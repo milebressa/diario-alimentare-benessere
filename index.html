@@ -467,6 +467,41 @@ body *:not(code):not(pre):not(.font-mono){font-family:inherit !important}
   .meal-food-result-name{flex:1 1 auto;min-width:0;font-size:.95rem;font-weight:800;line-height:1.3;overflow-wrap:anywhere}
   .meal-food-result-kcal{flex:0 1 auto;min-width:0;font-size:.78rem;font-weight:700;line-height:1.3;color:#2e7d5b;text-align:right;overflow-wrap:anywhere}
   .meal-food-no-results{font-size:.85rem;line-height:1.45;font-weight:600;color:#57534e;background:#fafaf9;border:1px solid #e7e5e4;border-radius:.9rem;padding:.7rem .8rem;margin:0}
+  .meal-food-more{display:block;width:100%;box-sizing:border-box;min-height:3.2rem;padding:.7rem .8rem;border:2px solid #2e7d5b;border-radius:.9rem;background:#eef5f0;color:#1e4630;font-size:.95rem;font-weight:800;cursor:pointer;text-align:center}
+  .meal-food-more:focus-visible{outline:3px solid #2e7d5b;outline-offset:2px}
+  /* Elenco completo dentro il pasto e gli Sgarri: stessa lista di Cibi, senza uscire dalla schermata */
+  .meal-elenco{border:2px solid #c6dbd0;border-radius:1.15rem;background:#f7faf8;padding:.85rem;scroll-margin-top:1rem;scroll-margin-bottom:calc(6.5rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)))}
+  .meal-elenco-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.6rem}
+  .meal-elenco-title{font-size:1rem;font-weight:800;color:#1e4630;line-height:1.3;margin:0}
+  .meal-elenco-sub{font-size:.82rem;line-height:1.45;color:#57534e;margin:.25rem 0 0}
+  .meal-elenco-close{flex:0 0 auto;min-height:2.9rem;padding:.55rem .8rem;border:2px solid #c6dbd0;border-radius:.9rem;background:#fff;color:#2e5038;font-size:.9rem;font-weight:800;cursor:pointer}
+  .meal-elenco-close:focus-visible,.meal-elenco-more:focus-visible,.meal-elenco-nuovo:focus-visible,.meal-nuovo-save:focus-visible,.meal-nuovo-cancel:focus-visible{outline:3px solid #2e7d5b;outline-offset:2px}
+  .meal-elenco-search,.meal-elenco-cat{display:block;width:100%;box-sizing:border-box;margin-top:.65rem;min-height:3.2rem;padding:.7rem .85rem;border:2px solid #d6d3d1;border-radius:.95rem;background:#fff;font-size:1rem;font-weight:600;color:#1c1917}
+  .meal-elenco-cat{font-weight:700}
+  .meal-elenco-list{display:grid;gap:.5rem;margin-top:.65rem}
+  .meal-elenco-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;width:100%;box-sizing:border-box;padding:.8rem;border:2px solid #e7e5e4;border-radius:1rem;background:#fff;color:#1c1917;text-align:left;cursor:pointer}
+  .meal-elenco-row:active{background:#eef5f0}
+  .meal-elenco-row:focus-visible{outline:3px solid #2e7d5b;outline-offset:2px}
+  .meal-elenco-row-main{flex:1 1 auto;min-width:0}
+  .meal-elenco-row-name{display:block;font-size:.95rem;font-weight:800;line-height:1.3;overflow-wrap:anywhere}
+  .meal-elenco-row-meta{display:block;margin-top:.2rem;font-size:.75rem;line-height:1.45;color:#78716c;overflow-wrap:anywhere}
+  .meal-elenco-usa{flex:0 0 auto;padding:.45rem .8rem;border-radius:.8rem;background:#eef5f0;color:#2e7d5b;border:1px solid #c6dbd0;font-size:.82rem;font-weight:800}
+  .meal-elenco-more,.meal-elenco-nuovo{display:block;width:100%;box-sizing:border-box;min-height:3.4rem;margin-top:.65rem;padding:.8rem;border-radius:1rem;font-size:.98rem;font-weight:800;cursor:pointer;text-align:center}
+  .meal-elenco-more{border:2px solid #c6dbd0;background:#eef5f0;color:#1e4630}
+  .meal-elenco-nuovo{border:2px solid #2e7d5b;background:#fff;color:#1e4630}
+  .meal-elenco-count{margin:.65rem 0 0;text-align:center;font-size:.8rem;font-weight:700;color:#78716c}
+  .meal-elenco-empty{margin:.65rem 0 0;padding:1rem;border:1px solid #e7e5e4;border-radius:1rem;background:#fff;text-align:center;font-size:.88rem;line-height:1.5;color:#57534e}
+  /* Nuovo cibo inserito senza uscire dal pasto o dagli Sgarri */
+  .meal-nuovo{border:2px solid #c6dbd0;border-radius:1.15rem;background:#eef5f0;padding:.85rem;scroll-margin-top:1rem;scroll-margin-bottom:calc(6.5rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)))}
+  .meal-nuovo-title{font-size:1rem;font-weight:800;color:#1e4630;line-height:1.3;margin:0}
+  .meal-nuovo-sub{font-size:.85rem;line-height:1.5;color:#44403c;margin:.3rem 0 0}
+  .meal-nuovo label{display:block;margin-top:.65rem;font-size:.8rem;font-weight:800;color:#44403c}
+  .meal-nuovo label.hidden{display:none}
+  .meal-nuovo input{display:block;width:100%;box-sizing:border-box;margin-top:.3rem;min-height:3.1rem;padding:.65rem .8rem;border:2px solid #d6d3d1;border-radius:.9rem;background:#fff;font-size:1rem;font-weight:600;color:#1c1917}
+  .meal-nuovo-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+  .meal-nuovo .qty-units{margin-top:.65rem}
+  .meal-nuovo-save{display:block;width:100%;box-sizing:border-box;min-height:3.6rem;margin-top:.85rem;padding:.85rem 1rem;border:2px solid #2e7d5b;border-radius:1rem;background:#2e7d5b;color:#fff;font-size:1.02rem;font-weight:800;cursor:pointer;text-align:center}
+  .meal-nuovo-cancel{display:block;width:100%;box-sizing:border-box;min-height:3rem;margin-top:.5rem;padding:.65rem;border:2px solid #c6dbd0;border-radius:1rem;background:#fff;color:#2e5038;font-size:.92rem;font-weight:800;cursor:pointer;text-align:center}
   /* Sgarro al posto di un pasto: scelta del pasto con pulsanti grandi */
   .treat-meal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;width:100%}
   .treat-meal-btn{min-height:3.6rem;padding:.7rem .5rem;border:2px solid #fda4af;border-radius:1rem;background:#fff;color:#881337;font-size:1.02rem;font-weight:800;line-height:1.2;cursor:pointer}
@@ -1373,7 +1408,7 @@ body *:not(code):not(pre):not(.font-mono){font-family:inherit !important}
                 <!-- Menu a tendina delle combinazioni esatte -->
                 <div>
                     <span id="sheko-base-label" class="text-xs font-bold text-stone-700 block mb-1">2. Scegli la base liquida o yogurt:</span>
-                    <p class="sheko-base-note">Nella lista, <strong>le dosi in grassetto sono le dosi ufficiali dal sito Sheko</strong>; le dosi non in grassetto sono dosi tratte dal gruppo di chi utilizza i prodotti Sheko.</p>
+                    <p class="sheko-base-note">Nella lista, <strong>le dosi in grassetto sono le dosi ufficiali Sheko, dal sito Sheko e dal libro Sheko</strong>; le dosi non in grassetto sono dosi tratte dal gruppo di chi utilizza i prodotti Sheko.</p>
                     <div id="sheko-base-picker">
                         <input type="hidden" id="sheko-base-select" value="ps">
                         <button type="button" id="sheko-base-button" class="sheko-base-button" aria-haspopup="listbox" aria-expanded="false" aria-controls="sheko-base-list" aria-labelledby="sheko-base-label sheko-base-button-text" onclick="toggleShekoBaseList()">
@@ -1510,8 +1545,8 @@ body *:not(code):not(pre):not(.font-mono){font-family:inherit !important}
                     <h2 class="text-base font-extrabold text-stone-800 flex items-center gap-2">
                         <span>🍽️</span> <span id="meals-card-title">I Pasti di Oggi</span>
                     </h2>
-                    <button type="button" onclick="switchTab('cibi')" class="text-xs font-bold text-sage-700 bg-sage-50 hover:bg-sage-100 px-3 py-1.5 rounded-xl border border-sage-200 transition">
-                        + Cerca Cibo 100g
+                    <button type="button" onclick="openMealElenco(selectedMealKey === 'sgarri' ? 'colazione' : selectedMealKey)" class="text-xs font-bold text-sage-700 bg-sage-50 hover:bg-sage-100 px-3 py-1.5 rounded-xl border border-sage-200 transition">
+                        🍎 Elenco completo
                     </button>
                 </div>
 
@@ -1567,12 +1602,16 @@ body *:not(code):not(pre):not(.font-mono){font-family:inherit !important}
                     <p id="meal-preview-sgarri" class="qty-conversion" aria-live="polite">Scrivi il nome del cibo: qui sotto compaiono gli alimenti da toccare</p>
                     <div class="flex justify-end"><button type="button" onclick="openTreatFoodArchive(true)" class="min-h-9 text-[11px] font-bold text-stone-600 underline">Non è in elenco? Inseriscilo</button></div>
                 </div>
+                <div id="meal-nuovo-sgarri"></div>
                 <button type="button" class="treat-elenco-btn" onclick="openTreatFoodArchive()">Cerca nell’elenco completo</button>
-                <button type="button" class="treat-cibi-btn" onclick="openTreatFoodArchive()">🍎 Scegli da Cibi e prodotti tuoi<span>Cibi, alimenti e prodotti: anche confezionati, creati da te e pizze classiche</span></button>
+                <button type="button" class="treat-cibi-btn" onclick="openTreatFoodArchive()">🍎 Scegli da Cibi e prodotti tuoi<span>La stessa lista si apre qui sotto, senza uscire dagli Sgarri: anche confezionati, creati da te e pizze classiche con le aggiunte</span></button>
+                <div id="meal-elenco-sgarri"></div>
                 <button type="button" class="cibi-photo-btn" onclick="goToPhotoPrompt('sgarri')">🍽️ Fotografa il piatto<span>Vai subito al prompt in Aiuto IA, poi torna qui a inserire lo sgarro</span></button>
                 <p class="text-xs text-stone-600 leading-relaxed">Con la foto il diario non riconosce il piatto da solo: ti prepara la richiesta da mandare alla tua IA con la foto. Poi torni qui e inserisci lo sgarro con le calorie stimate, scegliendo il pasto sostituito.</p>
                 <p class="text-sm font-extrabold text-rose-900">Oppure scrivilo tu</p>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2"><select id="treat-kind" onchange="updateTreatPreview()" class="rounded-xl border border-rose-300 bg-white px-3 py-3 text-sm font-semibold"><option>Pizza intera</option><option>Trancio di pizza</option><option>Sushi / piatto misto</option><option>Portata al ristorante</option><option>Birra piccola</option><option>Birra media</option><option>Birra grande</option><option>Vino / calice</option><option>Dolce</option><option>Altro</option></select><input id="treat-name" type="text" placeholder="Descrivi questa voce" class="rounded-xl border border-rose-300 bg-white px-3 py-3 text-sm"></div>
+                <p class="text-xs text-rose-800 leading-relaxed">Se scegli <strong>«Altro»</strong>, scrivi il nome del cibo, per esempio panino o hamburger: qui sotto compaiono gli alimenti di tutto l’elenco, con le calorie già pronte. Tocca quello giusto e le calorie si calcolano da sole: non devi saperle né scriverle tu.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2"><select id="treat-kind" onchange="updateTreatPreview();searchTreatAltroFood()" class="rounded-xl border border-rose-300 bg-white px-3 py-3 text-sm font-semibold"><option>Pizza intera</option><option>Trancio di pizza</option><option>Sushi / piatto misto</option><option>Portata al ristorante</option><option>Birra piccola</option><option>Birra media</option><option>Birra grande</option><option>Vino / calice</option><option>Dolce</option><option>Altro</option></select><input id="treat-name" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" oninput="searchTreatAltroFood()" placeholder="Scrivi il nome del cibo: es. panino, hamburger" class="rounded-xl border border-rose-300 bg-white px-3 py-3 text-sm"></div>
+                <div id="treat-altro-results" class="meal-food-results" aria-live="polite"></div>
                 <label id="treat-quantity-label" class="block text-[11px] font-bold text-rose-800">Quantità in pezzi<input id="treat-quantity" type="number" min="0" step="any" inputmode="decimal" value="1" oninput="updateTreatPreview()" class="mt-1 w-full rounded-xl border border-rose-300 bg-white px-3 py-3 text-base font-bold"></label>
                 <div class="qty-units" id="treat-qty-units" role="group" aria-label="Unità di misura dello sgarro"><button type="button" class="qty-unit-btn" data-qty-unit="pz" aria-pressed="true" onclick="setTreatUnit('pz')">Pezzi</button><button type="button" class="qty-unit-btn" data-qty-unit="g" aria-pressed="false" onclick="setTreatUnit('g')" aria-label="Grammi">g.</button><button type="button" class="qty-unit-btn" data-qty-unit="ml" aria-pressed="false" onclick="setTreatUnit('ml')" aria-label="Millilitri">ml.</button></div>
                 <p id="treat-conversion" class="qty-conversion" aria-live="polite"></p>
@@ -2106,7 +2145,7 @@ body *:not(code):not(pre):not(.font-mono){font-family:inherit !important}
 
         </section>
 
-        <section id="tab-guida" class="hidden space-y-4 fade-in"><div class="card-soft p-5 space-y-4"><h2 class="text-lg font-extrabold text-stone-800">📖 Guida all’uso</h2><p class="text-sm leading-relaxed text-stone-600">Passi brevi, con i nomi dei pulsanti come li trovi nel diario. I dati si salvano nel browser di questo dispositivo; per conservarli e trasferirli usa il backup in «Inizio» a fondo pagina.</p><div class="rounded-2xl bg-sage-50 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold text-sage-800">1. Primo accesso e Profilo</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>In alto tocca «Profilo». Lì trovi anche «FAQ», «Guida» e «Diario IA»: stanno solo in alto, senza doppioni.</li><li>Scegli se usi i frullati Sheko oppure l’alimentazione personalizzata.</li><li>Inserisci i tuoi dati: servono per calorie e BMI. Il nome o nickname è facoltativo.</li><li>Il primo peso inserito diventa il peso di partenza; le pesate successive aggiornano l’andamento.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">2. Inizio: solo tasti da selezionare</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>In «Inizio» ci sono solo i tasti, senza scritte introduttive e senza numeri: tocchi quello che ti serve. Il primo tasto, lungo e a tutta larghezza, ha scritto solo «Calcola le calorie» e porta all’unica pagina delle calorie, con calcolo, inserimento a mano, intelligenza artificiale, sito Sheko, ricalcolo se hai perso peso, range salvato con la sua provenienza e indice di massa corporea (BMI). Target, calorie assunte, calorie rimaste e acqua li vedi solo in «La mia giornata». Subito dopo c’è il menù «Aggiungi un pasto», verde; le altre voci hanno colori tenui diversi, così le distingui subito.</li><li>Dopo trovi «Prepara il frullato Sheko», «La mia giornata» e «Aiuto IA» in evidenza, poi «Idratazione», «Movimento e benessere», «Cibi e prodotti tuoi» e «Peso e misure».</li><li>In fondo, in ordine: «La mia spesa» e «Idee pasti» affiancati, poi «Salva serata» e «Condividi il diario» affiancati, poi il tasto largo «Guarda il video: come funziona il diario», poi «Backup e trasferimento dati» con «Crea backup» e «Importa backup», e per ultimo «Aggiungi il diario alla schermata Home».</li><li>In basso la barra è sempre: Inizio · Pasto · Frullato · Giornata · Aiuto IA.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">3. Aggiungi un pasto</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Tocca «Aggiungi un pasto» e scegli dal menù: Colazione, Spuntino 1, Pranzo, Spuntino 2, Cena e Sgarri.</li><li>Si vede solo il pasto scelto, in un’unica schermata. In alto c’è la barra data compatta, su una riga sola (per esempio «Oggi · gio 17 dic» con l’iconcina del calendario): di partenza è sempre oggi.</li><li>Se hai dimenticato i pasti di un giorno passato, vai a ritroso con le frecce oppure premi l’iconcina del calendario e seleziona direttamente il giorno che ti interessa, per inserire un pasto dimenticato o vedere cosa hai mangiato quel giorno: puoi andare indietro anche di settimane, fino a quando hai iniziato il diario. In alto vedi solo la data compatta di quel giorno (per esempio «mer 16 dic») e sotto «Torna a oggi», e tutto quello che inserisci va in quel giorno, non in oggi. La freccia avanti si ferma a oggi e con «Torna a oggi» rientri subito in oggi.</li><li>Nel giorno scelto puoi anche modificare o eliminare una voce inserita per errore, nello stesso modo di oggi, restando in quel giorno: «Modifica» o la ✕ accanto alla voce.</li><li>In «Cerca e scegli un alimento» scrivi il nome del cibo: i risultati restano sotto la ricerca, tocca quello giusto.</li><li>Se non lo trovi, tocca «Cerca nell’elenco completo» oppure «Non è in elenco? Inseriscilo».</li><li>Inserisci la quantità e aggiungi: la voce compare nel pasto scelto e puoi correggerla con «Modifica» o toglierla con «Elimina».</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">4. Quantità: Pezzi · g. · ml.</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Per ogni cibo scegli l’unità con i pulsanti «Pezzi», «g.» e «ml.»: il diario propone quella più sensata, per esempio Pezzi per una mela e ml. per il latte.</li><li>Puoi cambiare unità con un tocco: la conversione la fa il diario e le calorie si aggiornano.</li><li>Le pizze classiche sono nella ricerca generale di tutti i cibi: cerca «pizza» o il nome della pizza.</li><li>Tocca la pizza e, nello stesso pannello, scegli gli ingredienti aggiuntivi: il totale si aggiorna in un unico flusso e gli ingredienti già compresi non si contano due volte.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">5. Codice a barre, una sola volta nel pasto</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>In fondo alla stessa schermata del pasto trovi «Hai una confezione con codice a barre?» con il pulsante «Leggi il codice a barre».</li><li>Tocca «Scatta una foto al codice a barre», consenti la fotocamera se il telefono lo chiede e fai la foto al codice: non devi scrivere numeri.</li><li>Se dalla foto il codice non si legge, riprova a scattare. Solo come ultima riserva scrivi i numeri sotto le righe, in «Ultima riserva: scrivi il numero del codice a barre», e tocca «Cerca il prodotto».</li><li>Il diario cerca nome e calorie: tu confermi solo quanto ne hai usato, in Pezzi, g. o ml., e a quale pasto aggiungerlo.</li><li>Se i valori risultano per 100 ml ma sulla confezione c’è scritto grammi (o il contrario), tocca il pulsante di correzione sotto i valori.</li><li><strong class="sheko-barcode-note">Per i prodotti Sheko la scansione può dare errori o non trovare i gusti nuovi, per calorie e valori nutrizionali guarda il retro del barattolo.</strong> Se lo hai scansionato, il diario ti chiede di scrivere nome e valori «per 100 g» del barattolo una volta sola.</li><li>Se nell’archivio i valori sono impossibili per 100 g, il diario non li usa: scrivi i valori «per 100 g» della confezione una volta sola e restano salvati per quel codice.</li><li>Se il prodotto non si trova, scrivi nome e valori una volta sola: il diario lo ricorda collegato a quel codice e la prossima volta lo ritrova subito.</li></ol></div><div class="rounded-2xl border border-rose-200 bg-rose-50 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold text-rose-700">6. Sgarri: sostituiscono un pasto</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Lo sgarro non è un pasto in più: prende il posto di un pasto e conta una sola volta, dentro quel pasto.</li><li>Da «Aggiungi un pasto» scegli «Sgarri» e rispondi a «A che pasto hai fatto lo sgarro?»: Colazione, Spuntino 1, Pranzo, Spuntino 2 o Cena. Senza questa scelta lo sgarro non si salva.</li><li>Poi inserisci cosa hai mangiato: con la ricerca, con «Cerca nell’elenco completo», con «Scegli da Cibi e prodotti tuoi» (pizze con ingredienti aggiuntivi comprese), con «Fotografa il piatto» oppure con il codice a barre in fondo alla schermata.</li><li>Tocca «Aggiungi come sgarro»: compare in quel pasto, per esempio come sgarro a Cena, e puoi cambiare il pasto sostituito se hai sbagliato.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">7. Cibi e prodotti tuoi</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Cibi e prodotti tuoi». In alto trovi, in ordine: «Scatta una foto al codice a barre», poi «Fotografa il piatto», poi subito sotto «Nuovo cibo».</li><li>«Fotografa il piatto» ti porta diretto alla richiesta foto in «Aiuto IA».</li><li>«Nuovo cibo» dice «Non è in elenco? Crealo tu e salvalo tra i tuoi cibi»: toccandolo si apre il modulo subito sotto, con il campo del nome pronto.</li><li>Nel modulo, «Prodotto confezionato» si sceglie solo in questa pagina, in «Tipo», insieme ad «Alimento generico». Poi tocca «Salva il prodotto».</li><li>Pure in questa pagina le pizze classiche sono nella ricerca generale: cerca «pizza» o il nome della pizza e scegli gli ingredienti aggiuntivi nello stesso pannello.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">8. Prepara il frullato Sheko</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Prepara il frullato Sheko»: la ricetta pronta resta com’è.</li><li>Scegli il gusto del barattolo, la base liquida o lo yogurt e controlla le calorie per 100 ml. o g. sulla confezione.</li><li>Se vuoi, aggiungi collagene e fibre. Controlla «Totale Frullato Pronto» e aggiungilo al pasto con i pulsanti «+ Colazione», «+ Pranzo», «+ Spuntino» o «+ Cena».</li><li>Sotto il frullato trovi «Pancake proteico Sheko»: una porzione (45 g di preparato + 120 ml di latte) ha 207 calorie. Scegli quante porzioni (anche mezza) e il momento — colazione, spuntino, pranzo o cena — e tocca «Aggiungi il pancake al diario». Lo trovi anche cercando «pancake Sheko» nei pasti e in «Cibi e prodotti tuoi».</li><li>Per gli ingredienti tocca «Ingredienti del barattolo»: ci sono quelli di ogni gusto, del collagene, delle fibre e degli altri prodotti Sheko in «Ingredienti degli altri prodotti Sheko». Controlla sempre il tuo barattolo, perché le ricette possono cambiare.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">9. Personalizza la ricetta del frullato</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Tocca «Personalizza la ricetta (solo se ti serve)»: la ricetta pronta qui sopra non cambia.</li><li>Puoi mischiare fino a tre liquidi: con «+ Aggiungi un altro liquido» aggiungi gli altri e per ognuno scrivi quantità in ml. e calorie per 100 ml. dalla confezione.</li><li>Puoi mischiare due gusti di polvere: con «+ Aggiungi un altro gusto» aggiungi il secondo e per ognuno scrivi quantità in g. e calorie per 100 g. dalla confezione. Ogni gusto ha i suoi «Ingredienti del barattolo».</li><li>I totali di ml., g. e calorie si aggiornano mentre scrivi. Dai un nome alla ricetta e tocca «Salva ricetta»; con «Nuova ricetta» ne inizi un’altra.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">10. Calcola le calorie, ricalcolo, BMI e La mia giornata</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Tutto quello che riguarda le calorie sta in un’unica pagina, dal primo tasto lungo in «Inizio», «Calcola le calorie» (con scritto solo quello, senza numeri dentro): lì vedi il tuo range attuale e la sua provenienza, lo inserisci a mano, lo calcoli con l’intelligenza artificiale o dal sito Sheko, lo salvi con «Salva il range personalizzato», lo ricalcoli se hai perso peso e trovi anche l’indice di massa corporea (BMI) con la sua lettura gentile. Le stesse calorie le ottieni anche compilando il «Profilo» con peso, altezza ed età: è un unico range, uguale in tutti e due i posti. In «La mia giornata», invece, restano solo il target della giornata — quante calorie devi consumare, quante ne hai assunte e quante te ne restano — e l’acqua bevuta: lì non ci sono né il calcolo o ricalcolo delle calorie né il BMI, che stanno solo nella pagina «Calcola le calorie». Da «Inizio» tocca «La mia giornata»: è snella, con il target della giornata, le calorie assunte e rimaste, l’acqua, le calorie dell’attività fisica, «Voglia di dolce e stanchezza» e la frase di incoraggiamento.</li><li>In alto c’è la stessa barra data dei pasti: di partenza è oggi, e se oggi non hai inserito nulla la giornata di oggi resta vuota. Per andare a ritroso, oltre che con le frecce, premi l’iconcina del calendario e seleziona direttamente il giorno che ti interessa: così torni a un giorno passato, anche indietro di settimane, fino a quando hai iniziato il diario, e vedi com’è andata quella giornata: pasti, calorie assunte, calorie dell’attività fisica e acqua. In alto vedi solo la data di quel giorno, con sotto «Torna a oggi» per rientrare in oggi; la data scelta è una sola per tutto il diario, i giorni futuri non si possono scegliere e all’apertura si riparte sempre da oggi.</li><li>Le calorie introdotte con l’alimentazione e quelle consumate con l’attività fisica sono su righe separate: quelle del movimento non vengono sottratte una seconda volta.</li><li>Il metabolismo basale si calcola con la formula Mifflin-St Jeor dai tuoi dati; con il livello di attività si ottiene il fabbisogno totale e, per dimagrire, un deficit moderato e sostenibile. Vedi minimo, medio e massimo: se il minimo scenderebbe troppo, il diario lo alza e te lo spiega, senza proporre un limite uguale per tutti.</li><li>In «Come vuoi impostare le calorie?» le scelte sono tre: «Calorie calcolate da un professionista», «Calorie calcolate dall’intelligenza artificiale» oppure «Calorie calcolate dal sito Sheko». Scrivi «Minimo personalizzato» e «Massimo personalizzato» e tocca «Salva il range personalizzato»: ogni range resta salvato con la sua provenienza, anche se passi a un’altra scelta o modifichi i dati del profilo, e cambia solo se lo salvi di nuovo tu.</li><li>Per Sheko tocca «Calcola le calorie dal sito Sheko», proprio dove inserisci il range: si apre il calcolatore ufficiale in una nuova scheda. Calcola lì, poi torna qui, scegli «Calorie calcolate dal sito Sheko», inserisci manualmente minimo e massimo ottenuti e salva. Il diario non importa automaticamente il risultato.</li><li>Se hai perso peso, in «Calcola le calorie» trovi «Ricalcola le calorie se hai perso peso»: perdendo peso il corpo ha bisogno di meno cibo, quindi il range va ricalcolato con il peso attuale. Controlla «Il tuo peso attuale (kg)», aggiornalo se è cambiato e tocca «Ricalcola le calorie con il peso attuale»: il nuovo range viene calcolato dai dati del profilo aggiornati e salvato, e in «La mia giornata» vedi subito il nuovo target. I range di un professionista o del sito Sheko restano conservati e puoi tornarci quando vuoi.</li><li>L’indice di massa corporea, il «BMI (IMC)», lo trovi solo nella pagina «Calcola le calorie», con la sua lettura gentile: è preciso a un decimale e si calcola da peso e altezza; età e sesso aiutano a leggerlo, ma non cambiano il numero. È un’indicazione generale, non una diagnosi: senza peso e altezza nel profilo il diario non inventa nessun numero.</li><li>Sotto trovi «Storico alimentare», che mostra lo stesso giorno scelto nella barra data: lì puoi anche modificare o eliminare una voce di quel giorno con «Modifica» o «Elimina», restando in quel giorno. Poi trovi «Voglia di dolce e stanchezza» e «Un incoraggiamento» per il giorno scelto: la frase dipende da com’è andata la giornata rispetto al range — niente inserito ancora, sotto il range, dentro il range o sopra il range — e ruota tra tante frasi diverse. Se hai sforato, non ti dice «brava, continua così»: ti incoraggia a ripartire con calma il giorno dopo, senza rimproveri e senza giudizi.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">11. Idratazione: solo acqua</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Idratazione»: conta solo l’acqua bevuta. Caffè, tè, latte, bibite e succhi non vanno inseriti qui.</li><li>Usa «+ 1 Bicchiere d’acqua (250 ml)», «+ 200 ml», «+ 500 ml» o «+ 1 litro»; con i pulsanti più e meno correggi la quantità.</li><li>Il totale del giorno si aggiorna subito e resta registrato per quella data, così lo ritrovi nello storico. In alto c’è la barra data: se è scelto un giorno passato, l’acqua va in quel giorno.</li><li>Se hai sbagliato tutto, «Azzera l’acqua» ricomincia da zero per il giorno scelto.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">12. Movimento e benessere</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Movimento e benessere», scegli il tipo di attività (anche «Altra attività personalizzata», con il suo nome) e scrivi la «Durata (minuti)».</li><li>Per le calorie consumate scegli «Stima del diario», calcolata da attività, durata e peso del profilo, oppure «A mano (anche da smartphone, smartwatch o altri dispositivi)».</li><li>Tocca «+ Registra attività»: puoi registrare più attività nella stessa giornata e vedere il totale del giorno.</li><li>Se la stima è sbagliata, correggi il numero a mano, anche dopo aver salvato: il valore scritto a mano ha la precedenza. Il totale compare in «La mia giornata» sulla sua riga separata. In alto c’è la barra data: se è scelto un giorno passato, l’attività va in quel giorno.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">13. Peso e misure</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Peso e misure»: qui ci sono solo peso, andamento e centimetri.</li><li>Registra il peso con «Salva Peso» e guarda il «Grafico dell’andamento del peso».</li><li>Per le misure scegli la data, inserisci i centimetri e tocca «Registra Misure in cm»; puoi anche inserire pesi e misure di date passate, modificare o eliminare una singola registrazione.</li><li>Puoi scaricare storico e grafici in CSV e SVG. Il backup non sta qui: sta in «Inizio» a fondo pagina, in «Backup e trasferimento dati».</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">14. La mia spesa, Idee pasti e Salva serata</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Sono tre tasti separati in «Inizio», ognuno con la sua pagina.</li><li>«La mia spesa» è la tua lista della spesa: scrivi gli articoli, tocca «Aggiungi», e quando vuoi usa «Copia la lista» o «Scarica .txt».</li><li>«Idee pasti» contiene solo idee, regole per il tuo profilo e il prompt: tocca «Copia prompt idee pasto» e poi «Apri IA scelta».</li><li>«Salva serata» ti aiuta per la cena fuori, con consigli per prima, durante e il giorno dopo.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">15. Condividi il diario</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Condividi il diario».</li><li>Link e codice QR si creano da soli dall’indirizzo dove il diario è pubblicato: se un giorno l’indirizzo cambia, si aggiornano da soli, senza modificare niente.</li><li>Tocca «Condividi link» o «Copia link» per inviarlo, oppure fai inquadrare il codice QR con la fotocamera del telefono. «Apri collegamento» apre il diario da quel link.</li></ol></div><div class="rounded-2xl bg-amberwarm-50 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold text-amberwarm-700">16. Aggiungi il diario alla schermata Home</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>In «Inizio», per ultimo a fondo pagina, tocca «Aggiungi il diario alla schermata Home».</li><li>Su Android e computer, quando il browser lo offre, tocca «Aggiungi ora alla schermata Home» e dai la conferma finale: nessun sito può installarsi da solo senza la tua conferma.</li><li>Su iPhone e iPad apri il diario con Safari e fai tre tocchi: «Condividi» → «Aggiungi alla schermata Home» → «Aggiungi».</li><li>Solo dentro questa finestra trovi anche la parte dell’assistente Muse, per il widget: tocca «Copia la frase pronta», poi «Apri Muse» e incolla la frase alla tua Muse, che con il tuo permesso ti mette il widget.</li><li>Per il widget serve avere Muse. Icona-app e widget sono due cose diverse: senza Muse usa «Aggiungi il diario alla schermata Home» per l’icona-app.</li></ol></div><div class="rounded-2xl border border-coral-200 bg-coral-50 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold text-coral-700">17. Aiuto IA e Fotografa il piatto</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>«Aiuto IA» è in evidenza in «Inizio» e nella barra in basso. «Fotografa il piatto», da «Cibi e prodotti tuoi» e dagli Sgarri, ti porta diretto alla richiesta foto: «Prompt da copiare: foto del piatto».</li><li>Il diario non riconosce il piatto da solo e non analizza le immagini: ti prepara la richiesta da mandare alla tua intelligenza artificiale con la foto.</li><li>Tocca «Copia prompt per la foto», poi «Apri IA scelta». Nella chat incolla il testo, allega la foto con +, graffetta o fotocamera e invia tutto insieme.</li><li>Dopo la risposta torna nel diario e inserisci il pasto, o lo sgarro scegliendo il pasto sostituito, con le calorie stimate.</li><li>In «Aiuto IA» trovi anche i prompt per il diario di oggi e per fame, stanchezza o stallo. Il diario non invia niente da solo: sei tu a copiare e inviare.</li></ol></div><div class="rounded-2xl bg-amberwarm-50 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold text-amberwarm-700">18. Backup e trasferimento dati</h3><ol class="mt-2 list-decimal space-y-1 pl-5">
+        <section id="tab-guida" class="hidden space-y-4 fade-in"><div class="card-soft p-5 space-y-4"><h2 class="text-lg font-extrabold text-stone-800">📖 Guida all’uso</h2><p class="text-sm leading-relaxed text-stone-600">Passi brevi, con i nomi dei pulsanti come li trovi nel diario. I dati si salvano nel browser di questo dispositivo; per conservarli e trasferirli usa il backup in «Inizio» a fondo pagina.</p><div class="rounded-2xl bg-sage-50 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold text-sage-800">1. Primo accesso e Profilo</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>In alto tocca «Profilo». Lì trovi anche «FAQ», «Guida» e «Diario IA»: stanno solo in alto, senza doppioni.</li><li>Scegli se usi i frullati Sheko oppure l’alimentazione personalizzata.</li><li>Inserisci i tuoi dati: servono per calorie e BMI. Il nome o nickname è facoltativo.</li><li>Il primo peso inserito diventa il peso di partenza; le pesate successive aggiornano l’andamento.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">2. Inizio: solo tasti da selezionare</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>In «Inizio» ci sono solo i tasti, senza scritte introduttive e senza numeri: tocchi quello che ti serve. Il primo tasto, lungo e a tutta larghezza, ha scritto solo «Calcola le calorie» e porta all’unica pagina delle calorie, con calcolo, inserimento a mano, intelligenza artificiale, sito Sheko, ricalcolo se hai perso peso, range salvato con la sua provenienza e indice di massa corporea (BMI). Target, calorie assunte, calorie rimaste e acqua li vedi solo in «La mia giornata». Subito dopo c’è il menù «Aggiungi un pasto», verde; le altre voci hanno colori tenui diversi, così le distingui subito.</li><li>Dopo trovi «Prepara il frullato Sheko», «La mia giornata» e «Aiuto IA» in evidenza, poi «Idratazione», «Movimento e benessere», «Cibi e prodotti tuoi» e «Peso e misure».</li><li>In fondo, in ordine: «La mia spesa» e «Idee pasti» affiancati, poi «Salva serata» e «Condividi il diario» affiancati, poi il tasto largo «Guarda il video: come funziona il diario», poi «Backup e trasferimento dati» con «Crea backup» e «Importa backup», e per ultimo «Aggiungi il diario alla schermata Home».</li><li>In basso la barra è sempre: Inizio · Pasto · Frullato · Giornata · Aiuto IA.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">3. Aggiungi un pasto</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Tocca «Aggiungi un pasto» e scegli dal menù: Colazione, Spuntino 1, Pranzo, Spuntino 2, Cena e Sgarri.</li><li>Si vede solo il pasto scelto, in un’unica schermata. In alto c’è la barra data compatta, su una riga sola (per esempio «Oggi · gio 17 dic» con l’iconcina del calendario): di partenza è sempre oggi.</li><li>Se hai dimenticato i pasti di un giorno passato, vai a ritroso con le frecce oppure premi l’iconcina del calendario e seleziona direttamente il giorno che ti interessa, per inserire un pasto dimenticato o vedere cosa hai mangiato quel giorno: puoi andare indietro anche di settimane, fino a quando hai iniziato il diario. In alto vedi solo la data compatta di quel giorno (per esempio «mer 16 dic») e sotto «Torna a oggi», e tutto quello che inserisci va in quel giorno, non in oggi. La freccia avanti si ferma a oggi e con «Torna a oggi» rientri subito in oggi.</li><li>Nel giorno scelto puoi anche modificare o eliminare una voce inserita per errore, nello stesso modo di oggi, restando in quel giorno: «Modifica» o la ✕ accanto alla voce.</li><li>In «Cerca e scegli un alimento» scrivi il nome del cibo: i risultati restano sotto la ricerca, tocca quello giusto.</li><li>Se non lo trovi subito, tocca «Cerca nell’elenco completo»: si apre qui sotto, senza uscire dal pasto, la stessa lista di «Cibi e prodotti tuoi», con la ricerca e le categorie. Scrivi per esempio «pizza», «sushi» o «spaghetti» e tocca il cibo giusto: per le pizze classiche scegli anche le aggiunte, poi la quantità.</li><li>Se il cibo non è proprio in elenco, tocca «Non è in elenco? Inseriscilo»: lo scrivi qui, senza andare in «Cibi», viene aggiunto subito al pasto e resta salvato tra i tuoi cibi.</li><li>Inserisci la quantità e aggiungi: la voce compare nel pasto scelto e puoi correggerla con «Modifica» o toglierla con «Elimina».</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">4. Quantità: Pezzi · g. · ml.</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Per ogni cibo scegli l’unità con i pulsanti «Pezzi», «g.» e «ml.»: il diario propone quella più sensata, per esempio Pezzi per una mela e ml. per il latte.</li><li>Puoi cambiare unità con un tocco: la conversione la fa il diario e le calorie si aggiornano.</li><li>Le pizze classiche sono nella ricerca generale di tutti i cibi: cerca «pizza» o il nome della pizza.</li><li>Tocca la pizza e, nello stesso pannello, scegli gli ingredienti aggiuntivi: il totale si aggiorna in un unico flusso e gli ingredienti già compresi non si contano due volte.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">5. Codice a barre, una sola volta nel pasto</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>In fondo alla stessa schermata del pasto trovi «Hai una confezione con codice a barre?» con il pulsante «Leggi il codice a barre».</li><li>Tocca «Scatta una foto al codice a barre», consenti la fotocamera se il telefono lo chiede e fai la foto al codice: non devi scrivere numeri.</li><li>Se dalla foto il codice non si legge, riprova a scattare. Solo come ultima riserva scrivi i numeri sotto le righe, in «Ultima riserva: scrivi il numero del codice a barre», e tocca «Cerca il prodotto».</li><li>Il diario cerca nome e calorie: tu confermi solo quanto ne hai usato, in Pezzi, g. o ml., e a quale pasto aggiungerlo.</li><li>Se i valori risultano per 100 ml ma sulla confezione c’è scritto grammi (o il contrario), tocca il pulsante di correzione sotto i valori.</li><li><strong class="sheko-barcode-note">Per i prodotti Sheko la scansione può dare errori o non trovare i gusti nuovi, per calorie e valori nutrizionali guarda il retro del barattolo.</strong> Se lo hai scansionato, il diario ti chiede di scrivere nome e valori «per 100 g» del barattolo una volta sola.</li><li>Se nell’archivio i valori sono impossibili per 100 g, il diario non li usa: scrivi i valori «per 100 g» della confezione una volta sola e restano salvati per quel codice.</li><li>Se il prodotto non si trova, scrivi nome e valori una volta sola: il diario lo ricorda collegato a quel codice e la prossima volta lo ritrova subito.</li></ol></div><div class="rounded-2xl border border-rose-200 bg-rose-50 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold text-rose-700">6. Sgarri: sostituiscono un pasto</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Lo sgarro non è un pasto in più: prende il posto di un pasto e conta una sola volta, dentro quel pasto.</li><li>Da «Aggiungi un pasto» scegli «Sgarri» e rispondi a «A che pasto hai fatto lo sgarro?»: Colazione, Spuntino 1, Pranzo, Spuntino 2 o Cena. Senza questa scelta lo sgarro non si salva.</li><li>Poi inserisci cosa hai mangiato: scrivi il nome nella ricerca (per esempio «pizza»: compaiono tutte le pizze classiche e, toccandone una, scegli le aggiunte), oppure tocca «Cerca nell’elenco completo» o «Scegli da Cibi e prodotti tuoi»: la stessa lista dei Cibi si apre qui sotto, senza uscire dagli Sgarri. Se non è in elenco, tocca «Non è in elenco? Inseriscilo» e scrivilo qui: anche lì, scrivendo il nome, se il cibo è già in elenco compare con le calorie già pronte e basta toccarlo. Restano anche «Fotografa il piatto» e il codice a barre in fondo alla schermata.</li><li>Tocca «Aggiungi come sgarro»: compare in quel pasto, per esempio come sgarro a Cena, e puoi cambiare il pasto sostituito se hai sbagliato.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">7. Cibi e prodotti tuoi</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Cibi e prodotti tuoi». In alto trovi, in ordine: «Scatta una foto al codice a barre», poi «Fotografa il piatto», poi subito sotto «Nuovo cibo».</li><li>«Fotografa il piatto» ti porta diretto alla richiesta foto in «Aiuto IA».</li><li>«Nuovo cibo» dice «Non è in elenco? Crealo tu e salvalo tra i tuoi cibi»: toccandolo si apre il modulo subito sotto, con il campo del nome pronto.</li><li>Nel modulo, «Prodotto confezionato» si sceglie solo in questa pagina, in «Tipo», insieme ad «Alimento generico». Poi tocca «Salva il prodotto».</li><li>Pure in questa pagina le pizze classiche sono nella ricerca generale: cerca «pizza» o il nome della pizza e scegli gli ingredienti aggiuntivi nello stesso pannello.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">8. Prepara il frullato Sheko</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Prepara il frullato Sheko»: la ricetta pronta resta com’è.</li><li>Scegli il gusto del barattolo, la base liquida o lo yogurt e controlla le calorie per 100 ml. o g. sulla confezione.</li><li>Se vuoi, aggiungi collagene e fibre. Controlla «Totale Frullato Pronto» e aggiungilo al pasto con i pulsanti «+ Colazione», «+ Pranzo», «+ Spuntino» o «+ Cena».</li><li>Sotto il frullato trovi «Pancake proteico Sheko»: una porzione (45 g di preparato + 120 ml di latte) ha 207 calorie. Scegli quante porzioni (anche mezza) e il momento — colazione, spuntino, pranzo o cena — e tocca «Aggiungi il pancake al diario». Lo trovi anche cercando «pancake Sheko» nei pasti e in «Cibi e prodotti tuoi».</li><li>Per gli ingredienti tocca «Ingredienti del barattolo»: ci sono quelli di ogni gusto, del collagene, delle fibre e degli altri prodotti Sheko in «Ingredienti degli altri prodotti Sheko». Controlla sempre il tuo barattolo, perché le ricette possono cambiare.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">9. Personalizza la ricetta del frullato</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Tocca «Personalizza la ricetta (solo se ti serve)»: la ricetta pronta qui sopra non cambia.</li><li>Puoi mischiare fino a tre liquidi: con «+ Aggiungi un altro liquido» aggiungi gli altri e per ognuno scrivi quantità in ml. e calorie per 100 ml. dalla confezione.</li><li>Puoi mischiare due gusti di polvere: con «+ Aggiungi un altro gusto» aggiungi il secondo e per ognuno scrivi quantità in g. e calorie per 100 g. dalla confezione. Ogni gusto ha i suoi «Ingredienti del barattolo».</li><li>I totali di ml., g. e calorie si aggiornano mentre scrivi. Dai un nome alla ricetta e tocca «Salva ricetta»; con «Nuova ricetta» ne inizi un’altra.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">10. Calcola le calorie, ricalcolo, BMI e La mia giornata</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Tutto quello che riguarda le calorie sta in un’unica pagina, dal primo tasto lungo in «Inizio», «Calcola le calorie» (con scritto solo quello, senza numeri dentro): lì vedi il tuo range attuale e la sua provenienza, lo inserisci a mano, lo calcoli con l’intelligenza artificiale o dal sito Sheko, lo salvi con «Salva il range personalizzato», lo ricalcoli se hai perso peso e trovi anche l’indice di massa corporea (BMI) con la sua lettura gentile. Le stesse calorie le ottieni anche compilando il «Profilo» con peso, altezza ed età: è un unico range, uguale in tutti e due i posti. In «La mia giornata», invece, restano solo il target della giornata — quante calorie devi consumare, quante ne hai assunte e quante te ne restano — e l’acqua bevuta: lì non ci sono né il calcolo o ricalcolo delle calorie né il BMI, che stanno solo nella pagina «Calcola le calorie». Da «Inizio» tocca «La mia giornata»: è snella, con il target della giornata, le calorie assunte e rimaste, l’acqua, le calorie dell’attività fisica, «Voglia di dolce e stanchezza» e la frase di incoraggiamento.</li><li>In alto c’è la stessa barra data dei pasti: di partenza è oggi, e se oggi non hai inserito nulla la giornata di oggi resta vuota. Per andare a ritroso, oltre che con le frecce, premi l’iconcina del calendario e seleziona direttamente il giorno che ti interessa: così torni a un giorno passato, anche indietro di settimane, fino a quando hai iniziato il diario, e vedi com’è andata quella giornata: pasti, calorie assunte, calorie dell’attività fisica e acqua. In alto vedi solo la data di quel giorno, con sotto «Torna a oggi» per rientrare in oggi; la data scelta è una sola per tutto il diario, i giorni futuri non si possono scegliere e all’apertura si riparte sempre da oggi.</li><li>Le calorie introdotte con l’alimentazione e quelle consumate con l’attività fisica sono su righe separate: quelle del movimento non vengono sottratte una seconda volta.</li><li>Il metabolismo basale si calcola con la formula Mifflin-St Jeor dai tuoi dati; con il livello di attività si ottiene il fabbisogno totale e, per dimagrire, un deficit moderato e sostenibile. Vedi minimo, medio e massimo: se il minimo scenderebbe troppo, il diario lo alza e te lo spiega, senza proporre un limite uguale per tutti.</li><li>In «Come vuoi impostare le calorie?» le scelte sono tre: «Calorie calcolate da un professionista», «Calorie calcolate dall’intelligenza artificiale» oppure «Calorie calcolate dal sito Sheko». Scrivi «Minimo personalizzato» e «Massimo personalizzato» e tocca «Salva il range personalizzato»: ogni range resta salvato con la sua provenienza, anche se passi a un’altra scelta o modifichi i dati del profilo, e cambia solo se lo salvi di nuovo tu.</li><li>Per Sheko tocca «Calcola le calorie dal sito Sheko», proprio dove inserisci il range: si apre il calcolatore ufficiale in una nuova scheda. Calcola lì, poi torna qui, scegli «Calorie calcolate dal sito Sheko», inserisci manualmente minimo e massimo ottenuti e salva. Il diario non importa automaticamente il risultato.</li><li>Se hai perso peso, in «Calcola le calorie» trovi «Ricalcola le calorie se hai perso peso»: perdendo peso il corpo ha bisogno di meno cibo, quindi il range va ricalcolato con il peso attuale. Controlla «Il tuo peso attuale (kg)», aggiornalo se è cambiato e tocca «Ricalcola le calorie con il peso attuale»: il nuovo range viene calcolato dai dati del profilo aggiornati e salvato, e in «La mia giornata» vedi subito il nuovo target. I range di un professionista o del sito Sheko restano conservati e puoi tornarci quando vuoi.</li><li>L’indice di massa corporea, il «BMI (IMC)», lo trovi solo nella pagina «Calcola le calorie», con la sua lettura gentile: è preciso a un decimale e si calcola da peso e altezza; età e sesso aiutano a leggerlo, ma non cambiano il numero. È un’indicazione generale, non una diagnosi: senza peso e altezza nel profilo il diario non inventa nessun numero.</li><li>Sotto trovi «Storico alimentare», che mostra lo stesso giorno scelto nella barra data: lì puoi anche modificare o eliminare una voce di quel giorno con «Modifica» o «Elimina», restando in quel giorno. Poi trovi «Voglia di dolce e stanchezza» e «Un incoraggiamento» per il giorno scelto: la frase dipende da com’è andata la giornata rispetto al range — niente inserito ancora, sotto il range, dentro il range o sopra il range — e ruota tra tante frasi diverse. Se hai sforato, non ti dice «brava, continua così»: ti incoraggia a ripartire con calma il giorno dopo, senza rimproveri e senza giudizi.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">11. Idratazione: solo acqua</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Idratazione»: conta solo l’acqua bevuta. Caffè, tè, latte, bibite e succhi non vanno inseriti qui.</li><li>Usa «+ 1 Bicchiere d’acqua (250 ml)», «+ 200 ml», «+ 500 ml» o «+ 1 litro»; con i pulsanti più e meno correggi la quantità.</li><li>Il totale del giorno si aggiorna subito e resta registrato per quella data, così lo ritrovi nello storico. In alto c’è la barra data: se è scelto un giorno passato, l’acqua va in quel giorno.</li><li>Se hai sbagliato tutto, «Azzera l’acqua» ricomincia da zero per il giorno scelto.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">12. Movimento e benessere</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Movimento e benessere», scegli il tipo di attività (anche «Altra attività personalizzata», con il suo nome) e scrivi la «Durata (minuti)».</li><li>Per le calorie consumate scegli «Stima del diario», calcolata da attività, durata e peso del profilo, oppure «A mano (anche da smartphone, smartwatch o altri dispositivi)».</li><li>Tocca «+ Registra attività»: puoi registrare più attività nella stessa giornata e vedere il totale del giorno.</li><li>Se la stima è sbagliata, correggi il numero a mano, anche dopo aver salvato: il valore scritto a mano ha la precedenza. Il totale compare in «La mia giornata» sulla sua riga separata. In alto c’è la barra data: se è scelto un giorno passato, l’attività va in quel giorno.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">13. Peso e misure</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Peso e misure»: qui ci sono solo peso, andamento e centimetri.</li><li>Registra il peso con «Salva Peso» e guarda il «Grafico dell’andamento del peso».</li><li>Per le misure scegli la data, inserisci i centimetri e tocca «Registra Misure in cm»; puoi anche inserire pesi e misure di date passate, modificare o eliminare una singola registrazione.</li><li>Puoi scaricare storico e grafici in CSV e SVG. Il backup non sta qui: sta in «Inizio» a fondo pagina, in «Backup e trasferimento dati».</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">14. La mia spesa, Idee pasti e Salva serata</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Sono tre tasti separati in «Inizio», ognuno con la sua pagina.</li><li>«La mia spesa» è la tua lista della spesa: scrivi gli articoli, tocca «Aggiungi», e quando vuoi usa «Copia la lista» o «Scarica .txt».</li><li>«Idee pasti» contiene solo idee, regole per il tuo profilo e il prompt: tocca «Copia prompt idee pasto» e poi «Apri IA scelta».</li><li>«Salva serata» ti aiuta per la cena fuori, con consigli per prima, durante e il giorno dopo.</li></ol></div><div class="rounded-2xl bg-white border border-stone-200 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold ">15. Condividi il diario</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Condividi il diario».</li><li>Link e codice QR si creano da soli dall’indirizzo dove il diario è pubblicato: se un giorno l’indirizzo cambia, si aggiornano da soli, senza modificare niente.</li><li>Tocca «Condividi link» o «Copia link» per inviarlo, oppure fai inquadrare il codice QR con la fotocamera del telefono. «Apri collegamento» apre il diario da quel link.</li></ol></div><div class="rounded-2xl bg-amberwarm-50 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold text-amberwarm-700">16. Aggiungi il diario alla schermata Home</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>In «Inizio», per ultimo a fondo pagina, tocca «Aggiungi il diario alla schermata Home».</li><li>Su Android e computer, quando il browser lo offre, tocca «Aggiungi ora alla schermata Home» e dai la conferma finale: nessun sito può installarsi da solo senza la tua conferma.</li><li>Su iPhone e iPad apri il diario con Safari e fai tre tocchi: «Condividi» → «Aggiungi alla schermata Home» → «Aggiungi».</li><li>Solo dentro questa finestra trovi anche la parte dell’assistente Muse, per il widget: tocca «Copia la frase pronta», poi «Apri Muse» e incolla la frase alla tua Muse, che con il tuo permesso ti mette il widget.</li><li>Per il widget serve avere Muse. Icona-app e widget sono due cose diverse: senza Muse usa «Aggiungi il diario alla schermata Home» per l’icona-app.</li></ol></div><div class="rounded-2xl border border-coral-200 bg-coral-50 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold text-coral-700">17. Aiuto IA e Fotografa il piatto</h3><ol class="mt-2 list-decimal space-y-1 pl-5"><li>«Aiuto IA» è in evidenza in «Inizio» e nella barra in basso. «Fotografa il piatto», da «Cibi e prodotti tuoi» e dagli Sgarri, ti porta diretto alla richiesta foto: «Prompt da copiare: foto del piatto».</li><li>Il diario non riconosce il piatto da solo e non analizza le immagini: ti prepara la richiesta da mandare alla tua intelligenza artificiale con la foto.</li><li>Tocca «Copia prompt per la foto», poi «Apri IA scelta». Nella chat incolla il testo, allega la foto con +, graffetta o fotocamera e invia tutto insieme.</li><li>Dopo la risposta torna nel diario e inserisci il pasto, o lo sgarro scegliendo il pasto sostituito, con le calorie stimate.</li><li>In «Aiuto IA» trovi anche i prompt per il diario di oggi e per fame, stanchezza o stallo. Il diario non invia niente da solo: sei tu a copiare e inviare.</li></ol></div><div class="rounded-2xl bg-amberwarm-50 p-3 text-sm leading-relaxed text-stone-700"><h3 class="font-bold text-amberwarm-700">18. Backup e trasferimento dati</h3><ol class="mt-2 list-decimal space-y-1 pl-5">
 <li>I dati si salvano nel browser di questo dispositivo. Per conservarli e trasferirli, in «Inizio» scorri a fondo pagina fino a «Backup e trasferimento dati».</li>
 <li>Tocca «Crea backup»: il browser scarica un file JSON con il backup completo, dati e grafici compresi. Conservalo in una cartella sicura.</li>
 <li>Il file si chiama <strong style="overflow-wrap:anywhere">diario-alimentare-backup-AAAA-MM-GG.json</strong>: la parte finale è la data del giorno in cui lo hai creato, e di solito finisce nella cartella «Download». Se fai un secondo backup lo stesso giorno, alla fine può comparire un numero tra parentesi, per esempio (1): va bene lo stesso. Non rinominare il file e non cambiare <strong>.json</strong>.</li>
@@ -2125,11 +2164,11 @@ body *:not(code):not(pre):not(.font-mono){font-family:inherit !important}
                 <p class="text-sm leading-relaxed text-stone-600">Tocca una domanda per aprirla. I nomi dei pulsanti sono quelli che trovi nel diario adesso.</p>
                 <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">Da dove parto? Cosa trovo in Inizio?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><ol class="mt-2 list-decimal space-y-1 pl-5"><li>In «Inizio» trovi solo tasti da selezionare, senza scritte introduttive e senza numeri. Il primo tasto, lungo e a tutta larghezza, ha scritto solo «Calcola le calorie» e porta all’unica pagina delle calorie: calcolo, inserimento a mano, intelligenza artificiale, sito Sheko, ricalcolo se hai perso peso, range salvato con la sua provenienza e indice di massa corporea (BMI). Target, calorie assunte, calorie rimaste e acqua stanno solo in «La mia giornata». Subito dopo c’è il menù «Aggiungi un pasto», verde; le altre voci hanno colori tenui diversi.</li><li>Poi ci sono «Prepara il frullato Sheko», «La mia giornata» e «Aiuto IA» in evidenza, «Idratazione», «Movimento e benessere», «Cibi e prodotti tuoi» e «Peso e misure».</li><li>In fondo, in ordine: «La mia spesa» e «Idee pasti» affiancati, poi «Salva serata» e «Condividi il diario» affiancati, poi il tasto largo «Guarda il video: come funziona il diario», poi «Backup e trasferimento dati» con «Crea backup» e «Importa backup», e per ultimo «Aggiungi il diario alla schermata Home».</li><li>In alto stanno «Profilo», «FAQ», «Guida» e «Diario IA», senza doppioni. In basso la barra è Inizio · Pasto · Frullato · Giornata · Aiuto IA.</li></ol></div></details>
                 <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">C’è un video che mostra come funziona il diario?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><p>Sì: in «Inizio», sotto «Salva serata» e «Condividi il diario» e prima di «Backup e trasferimento dati», tocca il tasto largo «Guarda il video: come funziona il diario». Dura meno di due minuti e parte solo quando tocchi il tasto di riproduzione: non si avvia da solo.</p></div></details>
-                <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">Come aggiungo un pasto?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Tocca «Aggiungi un pasto» e scegli dal menù Colazione, Spuntino 1, Pranzo, Spuntino 2, Cena e Sgarri: si vede solo il pasto scelto.</li><li>In «Cerca e scegli un alimento» scrivi il nome del cibo e tocca il risultato giusto; se serve, usa «Cerca nell’elenco completo».</li><li>Scegli la quantità in «Pezzi», «g.» o «ml.» e aggiungi. Per correggere una voce usa «Modifica», per toglierla «Elimina».</li></ol></div></details>
+                <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">Come aggiungo un pasto?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Tocca «Aggiungi un pasto» e scegli dal menù Colazione, Spuntino 1, Pranzo, Spuntino 2, Cena e Sgarri: si vede solo il pasto scelto.</li><li>In «Cerca e scegli un alimento» scrivi il nome del cibo (per esempio «pizza», «fette biscottate», «marmellata») e tocca il risultato giusto tra quelli che compaiono sotto. Con «Cerca nell’elenco completo» si apre qui sotto, senza uscire dal pasto, la stessa lista di «Cibi e prodotti tuoi». Se non è in elenco, tocca «Non è in elenco? Inseriscilo» e scrivilo qui: anche lì, scrivendo il nome, se il cibo è già in elenco compare con le calorie già pronte e basta toccarlo.</li><li>Scegli la quantità in «Pezzi», «g.» o «ml.» e aggiungi. Per correggere una voce usa «Modifica», per toglierla «Elimina».</li></ol></div></details>
                 <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">Pezzi, g. o ml.: come scelgo la quantità?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><p>Il diario propone l’unità più sensata, per esempio Pezzi per una mela e ml. per il latte. Puoi cambiarla con un tocco sui pulsanti «Pezzi», «g.» e «ml.»: la conversione la fa il diario e le calorie si aggiornano.</p></div></details>
                 <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">Dove sono le pizze classiche? E gli ingredienti aggiuntivi?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Le pizze classiche sono integrate nella ricerca generale di tutti i cibi, nei pasti e in «Cibi e prodotti tuoi»: cerca «pizza» o il nome della pizza.</li><li>Tocca la pizza e, nello stesso pannello, scegli gli ingredienti aggiuntivi: è un unico flusso e il totale si aggiorna mentre scegli.</li><li>Gli ingredienti già compresi nella pizza non si contano due volte. Le calorie sono indicative per una pizza intera di dimensioni standard.</li></ol></div></details>
                 <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">Come uso il codice a barre di una confezione?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Aggiungi un pasto» scegli il pasto: in fondo alla stessa schermata trovi una sola volta «Hai una confezione con codice a barre?» con «Leggi il codice a barre».</li><li>Tocca «Scatta una foto al codice a barre», consenti la fotocamera se il telefono lo chiede e fai la foto al codice: non devi scrivere numeri.</li><li>Se dalla foto il codice non si legge, riprova a scattare. Solo come ultima riserva scrivi i numeri sotto le righe e tocca «Cerca il prodotto».</li><li>Il diario cerca nome e calorie nell’archivio pubblico Open Food Facts: tu confermi solo quanto ne hai usato, in Pezzi, g. o ml. Se il prodotto non si trova, scrivi nome e valori una volta sola e il diario lo ricorda collegato a quel codice: il codice a barre contiene solo un numero e nell’archivio pubblico non ci sono ancora tutti i prodotti italiani. Se i valori risultano per 100 ml ma sulla confezione c’è scritto grammi (o il contrario), tocca il pulsante di correzione sotto i valori: la correzione resta salvata. <strong class="sheko-barcode-note">Per i prodotti Sheko la scansione può dare errori o non trovare i gusti nuovi, per calorie e valori nutrizionali guarda il retro del barattolo.</strong> Se lo hai scansionato, il diario ti chiede di scrivere nome e valori «per 100 g» del barattolo una volta sola. Per gli altri prodotti, se nell’archivio i valori sono impossibili per 100 g (per esempio più di 100 g di proteine in 100 g), il diario non li usa: ti chiede i valori «per 100 g» della confezione una volta sola e poi li ricorda collegati a quel codice.</li><li>Lo stesso «Scatta una foto al codice a barre» è anche in «Cibi e prodotti tuoi», come primo pulsante in alto.</li></ol></div></details>
-                <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">Lo sgarro è un pasto in più?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><ol class="mt-2 list-decimal space-y-1 pl-5"><li>No: lo sgarro sostituisce un pasto e conta una sola volta, dentro quel pasto.</li><li>Da «Aggiungi un pasto» scegli «Sgarri» e rispondi a «A che pasto hai fatto lo sgarro?»: Colazione, Spuntino 1, Pranzo, Spuntino 2 o Cena. La scelta è obbligatoria, senza non si salva.</li><li>Inserisci lo sgarro con la ricerca, da «Scegli da Cibi e prodotti tuoi» (pizze con ingredienti aggiuntivi comprese), con «Fotografa il piatto» o con il codice a barre, poi tocca «Aggiungi come sgarro».</li><li>Compare in quel pasto e puoi cambiare il pasto sostituito se hai sbagliato.</li></ol></div></details>
+                <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">Lo sgarro è un pasto in più?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><ol class="mt-2 list-decimal space-y-1 pl-5"><li>No: lo sgarro sostituisce un pasto e conta una sola volta, dentro quel pasto.</li><li>Da «Aggiungi un pasto» scegli «Sgarri» e rispondi a «A che pasto hai fatto lo sgarro?»: Colazione, Spuntino 1, Pranzo, Spuntino 2 o Cena. La scelta è obbligatoria, senza non si salva.</li><li>Inserisci lo sgarro con la ricerca (scrivi «pizza» e tocca la pizza giusta: scegli anche le aggiunte), oppure con «Cerca nell’elenco completo» e «Scegli da Cibi e prodotti tuoi»: la stessa lista dei Cibi si apre qui sotto, senza uscire dagli Sgarri. Se non è in elenco, inseriscilo da «Non è in elenco? Inseriscilo». In «Oppure scrivilo tu», se scegli «Altro» e scrivi il nome del cibo, per esempio panino o hamburger, compaiono gli alimenti di tutto l’elenco con le calorie già pronte: tocca quello giusto e le calorie si calcolano da sole, senza scriverle tu. Restano anche «Fotografa il piatto» e il codice a barre.</li><li>Compare in quel pasto e puoi cambiare il pasto sostituito se hai sbagliato.</li></ol></div></details>
                 <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">Cosa trovo in Cibi e prodotti tuoi? In che ordine?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><ol class="mt-2 list-decimal space-y-1 pl-5"><li>In alto, in ordine: «Scatta una foto al codice a barre», poi «Fotografa il piatto», poi subito sotto «Nuovo cibo».</li><li>«Fotografa il piatto» va diretto alla richiesta foto in «Aiuto IA».</li><li>«Nuovo cibo» dice «Non è in elenco? Crealo tu e salvalo tra i tuoi cibi»: il modulo si apre subito sotto, con il campo del nome pronto.</li><li>«Prodotto confezionato» si sceglie solo in questa pagina, in «Tipo» nel modulo del nuovo cibo. Le pizze classiche sono nella ricerca generale, come tutti i cibi.</li></ol></div></details>
                 <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">Come preparo il frullato Sheko? E se voglio personalizzarlo?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><ol class="mt-2 list-decimal space-y-1 pl-5"><li>Da «Inizio» tocca «Prepara il frullato Sheko»: la ricetta pronta resta invariata. Scegli gusto e base, controlla le calorie sulla confezione e aggiungi il frullato al pasto.</li><li>Con «Personalizza la ricetta (solo se ti serve)» puoi mischiare fino a tre liquidi e due gusti di polvere, con «+ Aggiungi un altro liquido» e «+ Aggiungi un altro gusto».</li><li>Per ogni liquido e gusto scrivi quantità e calorie da confezione: i totali di ml., g. e calorie si aggiornano mentre scrivi. Poi tocca «Salva ricetta».</li><li>Il pancake proteico Sheko sta sotto il frullato, nella stessa pagina: una porzione ha 207 calorie. Scegli porzioni e momento (colazione, spuntino, pranzo o cena) e aggiungilo con «Aggiungi il pancake al diario». Cercando «pancake Sheko» lo trovi anche nei pasti e in «Cibi e prodotti tuoi».</li></ol></div></details>
                 <details class="rounded-2xl bg-sage-50 p-3"><summary class="cursor-pointer text-sm font-bold text-sage-800">Dove leggo gli ingredienti dei prodotti Sheko?</summary><div class="mt-2 text-sm leading-relaxed text-stone-700"><p>In «Prepara il frullato Sheko» scegli il gusto e tocca «Ingredienti del barattolo»: ci sono gli ingredienti di ogni gusto, del collagene, delle fibre e degli altri prodotti Sheko in «Ingredienti degli altri prodotti Sheko». Controlla sempre il tuo barattolo, perché le ricette possono cambiare.</p></div></details>
@@ -2462,11 +2501,15 @@ body *:not(code):not(pre):not(.font-mono){font-family:inherit !important}
         };
 
         // ---------------------------------------------------------
-        // 2. DATI SHEKO (11 COMBINAZIONI DELL'UTENTE)
+        // 2. DATI SHEKO (12 COMBINAZIONI)
         // ---------------------------------------------------------
-        // Dosi ufficiali dal sito Sheko (official:true, mostrate in grassetto
-        // nella lista) e dosi tratte dal gruppo di chi utilizza i prodotti
-        // Sheko (senza official, carattere normale). Yogurt greco 0%, kefir e
+        // Dosi ufficiali Sheko, dal sito Sheko e dal libro Sheko
+        // (official:true, mostrate in grassetto nella lista), e dosi tratte
+        // dal gruppo di chi utilizza i prodotti Sheko (senza official,
+        // carattere normale). Dal libro Sheko: bevanda all'avena 350 ml. +
+        // 27 g., bevanda al riso 275 ml. + 36 g., bevanda alla mandorla
+        // 275 ml. + 36 g., bevanda al cocco 275 ml. + 36 g. di polvere,
+        // tutte in grassetto e senza doppioni. Yogurt greco 0%, kefir e
         // skyr: 200 g./ml. + 18 g. di polvere, in grassetto. Kcal base per
         // 100 ml./g. modificabili leggendo la confezione.
         const SHEKO_BASES = [
@@ -2474,9 +2517,10 @@ body *:not(code):not(pre):not(.font-mono){font-family:inherit !important}
             {id:'scremato',name:'Latte scremato',qty:300,unit:'ml',powder:25,total:206},
             {id:'sl',name:'Latte senza lattosio parzialmente scremato',qty:275,unit:'ml',powder:18,total:203,official:true},
             {id:'soia',name:'Bevanda alla soia senza zuccheri',qty:300,unit:'ml',powder:25,total:200},
-            {id:'mandorla',name:'Bevanda alla mandorla senza zuccheri',qty:300,unit:'ml',powder:36,total:184},
-            {id:'avena',name:'Bevanda all’avena senza zuccheri',qty:250,unit:'ml',powder:25,total:206},
-            {id:'cocco',name:'Bevanda al cocco senza zuccheri',qty:300,unit:'ml',powder:32,total:189},
+            {id:'mandorla',name:'Bevanda alla mandorla senza zuccheri',qty:275,unit:'ml',powder:36,total:181,official:true},
+            {id:'avena',name:'Bevanda all’avena senza zuccheri',qty:350,unit:'ml',powder:27,total:256,official:true},
+            {id:'cocco',name:'Bevanda al cocco senza zuccheri',qty:275,unit:'ml',powder:36,total:200,official:true},
+            {id:'riso',name:'Bevanda al riso',qty:275,unit:'ml',powder:36,total:274,official:true},
             {id:'yogurt_magro',name:'Yogurt magro bianco',qty:250,unit:'g',powder:27,total:199},
             {id:'greco0',name:'Yogurt greco 0%',qty:200,unit:'g',powder:18,total:187,official:true},
             {id:'kefir',name:'Kefir bianco naturale',qty:200,unit:'ml',powder:18,total:162,official:true},
@@ -2724,7 +2768,7 @@ body *:not(code):not(pre):not(.font-mono){font-family:inherit !important}
             { id: 'f86', name: 'Cozze / Vongole (solo polpa)', cat: 'Pesce & Mare', kcal: 78, p: 11.5, c: 2.5, f: 2.2, tags: [] },
 
             // FORMAGGI, LATTICINI & UOVA
-            { id: 'f87', name: 'Uova intere di gallina (1 uovo ≈ 60g)', cat: 'Formaggi, Latticini & Uova', kcal: 128, p: 12.4, c: 0.7, f: 8.7, tags: [] },
+            { id: 'f87', name: 'Uova intere di gallina (1 uovo, circa 60 grammi)', cat: 'Formaggi, Latticini & Uova', kcal: 128, p: 12.4, c: 0.7, f: 8.7, tags: [] },
             { id: 'f88', name: 'Albume d\'uovo', cat: 'Formaggi, Latticini & Uova', kcal: 43, p: 10.7, c: 0.0, f: 0.0, tags: [] },
             { id: 'f89', name: 'Tuorlo d\'uovo', cat: 'Formaggi, Latticini & Uova', kcal: 325, p: 15.8, c: 0.5, f: 29.0, tags: ['satFat'] },
             { id: 'f90', name: 'Latte parzialmente scremato', cat: 'Formaggi, Latticini & Uova', kcal: 47, p: 3.3, c: 4.9, f: 1.6, tags: ['lactose'] },
@@ -2816,7 +2860,7 @@ body *:not(code):not(pre):not(.font-mono){font-family:inherit !important}
             { id: 'f172', name: 'Semi di chia / lino', cat: 'Frutta Fresca & Secca', kcal: 495, p: 18.0, c: 30.0, f: 32.0, tags: [] },
 
             // CONDIMENTI, DOLCI & BEVANDE
-            { id: 'f173', name: 'Olio Extra Vergine d\'Oliva (1 cucchiaio ≈ 10g)', cat: 'Condimenti & Dolci', kcal: 884, p: 0.0, c: 0.0, f: 100.0, tags: [] },
+            { id: 'f173', name: 'Olio Extra Vergine d\'Oliva (1 cucchiaio, circa 10 grammi)', cat: 'Condimenti & Dolci', kcal: 884, p: 0.0, c: 0.0, f: 100.0, tags: [] },
             { id: 'f174', name: 'Burro', cat: 'Condimenti & Dolci', kcal: 717, p: 0.8, c: 0.1, f: 81.0, tags: ['satFat'] },
             { id: 'f175', name: 'Maionese classica', cat: 'Condimenti & Dolci', kcal: 680, p: 1.2, c: 2.0, f: 74.0, tags: ['satFat'] },
             { id: 'f176', name: 'Aceto balsamico / Aceto di mele', cat: 'Condimenti & Dolci', kcal: 88, p: 0.5, c: 17.0, f: 0.0, tags: [] },
@@ -2838,35 +2882,35 @@ body *:not(code):not(pre):not(.font-mono){font-family:inherit !important}
             { id: 'f192', name: 'Tiramisù', cat: 'Condimenti & Dolci', kcal: 295, p: 5.5, c: 28.0, f: 18.0, tags: ['sugar', 'satFat', 'lactose', 'gluten'] },
             { id: 'f193', name: 'Gelato artigianale alla frutta', cat: 'Condimenti & Dolci', kcal: 135, p: 0.8, c: 31.0, f: 0.5, tags: ['sugar'] },
             { id: 'f194', name: 'Gelato artigianale alle creme', cat: 'Condimenti & Dolci', kcal: 215, p: 3.8, c: 25.0, f: 11.0, tags: ['sugar', 'satFat', 'lactose'] },
-            { id: 'f195', name: 'Pizza Margherita (1 pizza intera ≈ 320g)', cat: 'Pizze classiche', kcal: 265, p: 11.0, c: 34.0, f: 9.0, tags: ['gluten', 'lactose'], wholeKcal: 850, pieceGrams: 320, preferredUnit: 'pz' },
-            { id: 'f196', name: 'Pizza Marinara (1 pizza intera ≈ 320g, senza mozzarella)', cat: 'Pizze classiche', kcal: 225, p: 7.5, c: 38.0, f: 4.5, tags: ['gluten'], wholeKcal: 720, pieceGrams: 320, preferredUnit: 'pz' },
-            { id: 'pizza-capricciosa', name: 'Pizza Capricciosa (1 pizza intera ≈ 380g)', cat: 'Pizze classiche', kcal: 258, p: 10.5, c: 30, f: 10.5, tags: ['gluten', 'lactose'], wholeKcal: 980, pieceGrams: 380, preferredUnit: 'pz' },
-            { id: 'pizza-quattro-stagioni', name: 'Pizza Quattro stagioni (1 pizza intera ≈ 380g)', cat: 'Pizze classiche', kcal: 261, p: 10.5, c: 30, f: 10.8, tags: ['gluten', 'lactose'], wholeKcal: 990, pieceGrams: 380, preferredUnit: 'pz' },
-            { id: 'pizza-quattro-formaggi', name: 'Pizza Quattro formaggi (1 pizza intera ≈ 360g)', cat: 'Pizze classiche', kcal: 300, p: 13, c: 29, f: 14, tags: ['gluten', 'lactose'], wholeKcal: 1080, pieceGrams: 360, preferredUnit: 'pz' },
-            { id: 'pizza-diavola', name: 'Pizza Diavola (1 pizza intera ≈ 350g)', cat: 'Pizze classiche', kcal: 291, p: 11.5, c: 30, f: 13, tags: ['gluten', 'lactose'], wholeKcal: 1020, pieceGrams: 350, preferredUnit: 'pz' },
-            { id: 'pizza-napoli', name: 'Pizza Napoli (1 pizza intera ≈ 340g)', cat: 'Pizze classiche', kcal: 259, p: 11, c: 32, f: 8.5, tags: ['gluten', 'lactose'], wholeKcal: 880, pieceGrams: 340, preferredUnit: 'pz' },
-            { id: 'pizza-prosciutto-funghi', name: 'Pizza Prosciutto e funghi (1 pizza intera ≈ 360g)', cat: 'Pizze classiche', kcal: 264, p: 11.5, c: 30, f: 10, tags: ['gluten', 'lactose'], wholeKcal: 950, pieceGrams: 360, preferredUnit: 'pz' },
-            { id: 'pizza-funghi', name: 'Pizza Funghi (1 pizza intera ≈ 340g)', cat: 'Pizze classiche', kcal: 259, p: 10.5, c: 32, f: 8.8, tags: ['gluten', 'lactose'], wholeKcal: 880, pieceGrams: 340, preferredUnit: 'pz' },
-            { id: 'pizza-ortolana', name: 'Pizza Ortolana (1 pizza intera ≈ 360g)', cat: 'Pizze classiche', kcal: 228, p: 9.5, c: 32, f: 7.5, tags: ['gluten', 'lactose'], wholeKcal: 820, pieceGrams: 360, preferredUnit: 'pz' },
-            { id: 'pizza-vegetariana', name: 'Pizza Vegetariana (1 pizza intera ≈ 360g)', cat: 'Pizze classiche', kcal: 233, p: 9.8, c: 32, f: 7.8, tags: ['gluten', 'lactose'], wholeKcal: 840, pieceGrams: 360, preferredUnit: 'pz' },
-            { id: 'pizza-boscaiola', name: 'Pizza Boscaiola (1 pizza intera ≈ 380g)', cat: 'Pizze classiche', kcal: 276, p: 11.5, c: 29, f: 12.5, tags: ['gluten', 'lactose'], wholeKcal: 1050, pieceGrams: 380, preferredUnit: 'pz' },
-            { id: 'pizza-wurstel-patatine', name: 'Pizza Würstel e patatine (1 pizza intera ≈ 400g)', cat: 'Pizze classiche', kcal: 288, p: 10.5, c: 34, f: 12.5, tags: ['gluten', 'lactose'], wholeKcal: 1150, pieceGrams: 400, preferredUnit: 'pz' },
-            { id: 'pizza-salsiccia-friarielli', name: 'Pizza Salsiccia e friarielli (1 pizza intera ≈ 380g)', cat: 'Pizze classiche', kcal: 284, p: 11.5, c: 29, f: 13.5, tags: ['gluten', 'lactose'], wholeKcal: 1080, pieceGrams: 380, preferredUnit: 'pz' },
-            { id: 'pizza-prosciutto-cotto', name: 'Pizza Prosciutto cotto (1 pizza intera ≈ 350g)', cat: 'Pizze classiche', kcal: 263, p: 11.5, c: 31, f: 9.5, tags: ['gluten', 'lactose'], wholeKcal: 920, pieceGrams: 350, preferredUnit: 'pz' },
-            { id: 'pizza-tonno-cipolla', name: 'Pizza Tonno e cipolla (1 pizza intera ≈ 360g)', cat: 'Pizze classiche', kcal: 261, p: 12, c: 30, f: 9.5, tags: ['gluten', 'lactose'], wholeKcal: 940, pieceGrams: 360, preferredUnit: 'pz' },
+            { id: 'f195', name: 'Pizza Margherita (1 pizza intera, circa 320 grammi)', cat: 'Pizze classiche', kcal: 265, p: 11.0, c: 34.0, f: 9.0, tags: ['gluten', 'lactose'], wholeKcal: 850, pieceGrams: 320, preferredUnit: 'pz' },
+            { id: 'f196', name: 'Pizza Marinara (1 pizza intera, circa 320 grammi, senza mozzarella)', cat: 'Pizze classiche', kcal: 225, p: 7.5, c: 38.0, f: 4.5, tags: ['gluten'], wholeKcal: 720, pieceGrams: 320, preferredUnit: 'pz' },
+            { id: 'pizza-capricciosa', name: 'Pizza Capricciosa (1 pizza intera, circa 380 grammi)', cat: 'Pizze classiche', kcal: 258, p: 10.5, c: 30, f: 10.5, tags: ['gluten', 'lactose'], wholeKcal: 980, pieceGrams: 380, preferredUnit: 'pz' },
+            { id: 'pizza-quattro-stagioni', name: 'Pizza Quattro stagioni (1 pizza intera, circa 380 grammi)', cat: 'Pizze classiche', kcal: 261, p: 10.5, c: 30, f: 10.8, tags: ['gluten', 'lactose'], wholeKcal: 990, pieceGrams: 380, preferredUnit: 'pz' },
+            { id: 'pizza-quattro-formaggi', name: 'Pizza Quattro formaggi (1 pizza intera, circa 360 grammi)', cat: 'Pizze classiche', kcal: 300, p: 13, c: 29, f: 14, tags: ['gluten', 'lactose'], wholeKcal: 1080, pieceGrams: 360, preferredUnit: 'pz' },
+            { id: 'pizza-diavola', name: 'Pizza Diavola (1 pizza intera, circa 350 grammi)', cat: 'Pizze classiche', kcal: 291, p: 11.5, c: 30, f: 13, tags: ['gluten', 'lactose'], wholeKcal: 1020, pieceGrams: 350, preferredUnit: 'pz' },
+            { id: 'pizza-napoli', name: 'Pizza Napoli (1 pizza intera, circa 340 grammi)', cat: 'Pizze classiche', kcal: 259, p: 11, c: 32, f: 8.5, tags: ['gluten', 'lactose'], wholeKcal: 880, pieceGrams: 340, preferredUnit: 'pz' },
+            { id: 'pizza-prosciutto-funghi', name: 'Pizza Prosciutto e funghi (1 pizza intera, circa 360 grammi)', cat: 'Pizze classiche', kcal: 264, p: 11.5, c: 30, f: 10, tags: ['gluten', 'lactose'], wholeKcal: 950, pieceGrams: 360, preferredUnit: 'pz' },
+            { id: 'pizza-funghi', name: 'Pizza Funghi (1 pizza intera, circa 340 grammi)', cat: 'Pizze classiche', kcal: 259, p: 10.5, c: 32, f: 8.8, tags: ['gluten', 'lactose'], wholeKcal: 880, pieceGrams: 340, preferredUnit: 'pz' },
+            { id: 'pizza-ortolana', name: 'Pizza Ortolana (1 pizza intera, circa 360 grammi)', cat: 'Pizze classiche', kcal: 228, p: 9.5, c: 32, f: 7.5, tags: ['gluten', 'lactose'], wholeKcal: 820, pieceGrams: 360, preferredUnit: 'pz' },
+            { id: 'pizza-vegetariana', name: 'Pizza Vegetariana (1 pizza intera, circa 360 grammi)', cat: 'Pizze classiche', kcal: 233, p: 9.8, c: 32, f: 7.8, tags: ['gluten', 'lactose'], wholeKcal: 840, pieceGrams: 360, preferredUnit: 'pz' },
+            { id: 'pizza-boscaiola', name: 'Pizza Boscaiola (1 pizza intera, circa 380 grammi)', cat: 'Pizze classiche', kcal: 276, p: 11.5, c: 29, f: 12.5, tags: ['gluten', 'lactose'], wholeKcal: 1050, pieceGrams: 380, preferredUnit: 'pz' },
+            { id: 'pizza-wurstel-patatine', name: 'Pizza Würstel e patatine (1 pizza intera, circa 400 grammi)', cat: 'Pizze classiche', kcal: 288, p: 10.5, c: 34, f: 12.5, tags: ['gluten', 'lactose'], wholeKcal: 1150, pieceGrams: 400, preferredUnit: 'pz' },
+            { id: 'pizza-salsiccia-friarielli', name: 'Pizza Salsiccia e friarielli (1 pizza intera, circa 380 grammi)', cat: 'Pizze classiche', kcal: 284, p: 11.5, c: 29, f: 13.5, tags: ['gluten', 'lactose'], wholeKcal: 1080, pieceGrams: 380, preferredUnit: 'pz' },
+            { id: 'pizza-prosciutto-cotto', name: 'Pizza Prosciutto cotto (1 pizza intera, circa 350 grammi)', cat: 'Pizze classiche', kcal: 263, p: 11.5, c: 31, f: 9.5, tags: ['gluten', 'lactose'], wholeKcal: 920, pieceGrams: 350, preferredUnit: 'pz' },
+            { id: 'pizza-tonno-cipolla', name: 'Pizza Tonno e cipolla (1 pizza intera, circa 360 grammi)', cat: 'Pizze classiche', kcal: 261, p: 12, c: 30, f: 9.5, tags: ['gluten', 'lactose'], wholeKcal: 940, pieceGrams: 360, preferredUnit: 'pz' },
             // Pancake proteico Sheko: valori della porzione preparata come da
             // confezione (45 g di preparato + 120 ml di latte 1,5% = 207 kcal,
             // P 25,2 g, C 16,0 g, G 3,4 g, dal sito Sheko). I valori per 100 g
             // sono ricavati sulla porzione preparata di circa 165 g, così
             // 1 pezzo = 1 porzione = 207 kcal anche nella ricerca dei pasti.
             { id: 'sheko-pancake', name: 'Pancake proteico Sheko (1 porzione: 45 g di preparato + 120 ml di latte)', cat: 'Prodotti Sheko', kcal: 125.5, p: 15.3, c: 9.7, f: 2.1, tags: ['gluten', 'lactose'], wholeKcal: 207, wholeLabel: '1 porzione', pieceGrams: 165, preferredUnit: 'pz', searchTerms: ['pancake sheko', 'waffle sheko', 'pancake proteico', 'preparato proteico pancake waffle'] },
-            { id: 'f197', name: 'Vino rosso / bianco (1 calice ≈ 125ml)', cat: 'Condimenti & Dolci', kcal: 75, p: 0.1, c: 1.5, f: 0.0, tags: [] },
-            { id: 'f198', name: 'Birra chiara (1 lattina ≈ 330ml)', cat: 'Condimenti & Dolci', kcal: 34, p: 0.3, c: 2.8, f: 0.0, tags: ['gluten'] },
+            { id: 'f197', name: 'Vino rosso / bianco (1 calice, circa 125 millilitri)', cat: 'Condimenti & Dolci', kcal: 75, p: 0.1, c: 1.5, f: 0.0, tags: [] },
+            { id: 'f198', name: 'Birra chiara (1 lattina, circa 330 millilitri)', cat: 'Condimenti & Dolci', kcal: 34, p: 0.3, c: 2.8, f: 0.0, tags: ['gluten'] },
             { id: 'f199', name: 'Succo di frutta 100% (senza zuccheri aggiunti)', cat: 'Condimenti & Dolci', kcal: 46, p: 0.4, c: 10.5, f: 0.1, tags: ['sugar'] },
             { id: 'f200', name: 'Bibita gassata zuccherata (es. Cola / Aranciata)', cat: 'Condimenti & Dolci', kcal: 42, p: 0.0, c: 10.6, f: 0.0, tags: ['sugar'] },
             { id: 'f201', name: 'Bibita Zero / Light (senza zucchero)', cat: 'Condimenti & Dolci', kcal: 1, p: 0.0, c: 0.0, f: 0.0, tags: [] },
             { id: 'f202', name: 'Caffè espresso (senza zucchero)', cat: 'Condimenti & Dolci', kcal: 2, p: 0.1, c: 0.3, f: 0.0, tags: [] },
-            { id: 'f203', name: 'Cappuccino con latte parzialmente scremato (1 tazza ≈ 150ml)', cat: 'Condimenti & Dolci', kcal: 45, p: 3.1, c: 4.6, f: 1.5, tags: ['lactose'] },
+            { id: 'f203', name: 'Cappuccino con latte parzialmente scremato (1 tazza, circa 150 millilitri)', cat: 'Condimenti & Dolci', kcal: 45, p: 3.1, c: 4.6, f: 1.5, tags: ['lactose'] },
             { id: 'f204', name: 'Tisana / Tè verde / Infuso senza zucchero', cat: 'Condimenti & Dolci', kcal: 1, p: 0.0, c: 0.2, f: 0.0, tags: [] },
             { id: 'f205', name: 'Bevanda vegetale di soia (senza zuccheri)', cat: 'Condimenti & Dolci', kcal: 35, p: 3.3, c: 1.5, f: 1.8, tags: [] },
             { id: 'f206', name: 'Bevanda vegetale di mandorla (senza zuccheri)', cat: 'Condimenti & Dolci', kcal: 22, p: 0.5, c: 2.5, f: 1.1, tags: [] },
@@ -8611,34 +8655,8 @@ const USDA_SURVEY_DB = [
         }
         function openTreatFoodArchive(addNew) {
             selectedMealKey = 'sgarri';
-            pendingMealKey = 'sgarri';
-            var typedName = (document.getElementById('meal-food-sgarri')?.value || '').trim();
-            if (typeof switchTab === 'function') switchTab('cibi');
-            var search = document.getElementById('food-search-input');
-            if (search) search.value = addNew ? '' : typedName;
-            activeFoodCategory = 'Tutti';
-            if (typeof renderFoodList === 'function') renderFoodList();
-            updateCibiTreatsContext();
-            if (addNew) {
-                var form = document.getElementById('custom-food-form');
-                if (form) form.classList.remove('hidden');
-                var newFoodBtn = document.getElementById('cibi-new-food-btn');
-                if (newFoodBtn) newFoodBtn.setAttribute('aria-expanded', 'true');
-                var barcodeInput = document.getElementById('cf-barcode');
-                if (barcodeInput) barcodeInput.value = '';
-                var barcodeNote = document.getElementById('cf-barcode-note');
-                if (barcodeNote) barcodeNote.classList.add('hidden');
-                if (typedName) document.getElementById('cf-name').value = typedName;
-                updateCustomFoodTreatContext();
-                if (typeof updateCustomFoodQty === 'function') updateCustomFoodQty(true);
-                var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-                if (form) form.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
-                setTimeout(function () { var f = document.getElementById('cf-name'); if (f) f.focus({ preventScroll: true }); }, reduceMotion ? 0 : 350);
-            } else if (typeof showToast === 'function') {
-                showToast(selectedTreatMealKey
-                    ? 'Scegli un cibo o un prodotto: lo aggiungeremo come sgarro a ' + MEAL_MENU_LABELS[selectedTreatMealKey]
-                    : 'Scegli un cibo o un prodotto: lo aggiungeremo come sgarro, scegliendo il pasto sostituito', '🍕');
-            }
+            if (addNew) openMealNuovo('sgarri');
+            else openMealElenco('sgarri');
         }
         function scrollToTreatsCard(highlight) {
             window.setTimeout(function () {
@@ -9836,12 +9854,15 @@ const USDA_SURVEY_DB = [
                         <span class="text-xs font-extrabold text-sage-700">${mealKcal} kcal</span>
                     </div>
                     <div class="space-y-1.5">${itemsHtml}</div>
-                    <div class="rounded-xl border border-sage-200 bg-white p-2.5 space-y-2"><label class="block text-[11px] font-bold text-stone-600" for="meal-food-${m.key}">Cerca e scegli un alimento</label><input id="meal-food-${m.key}" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" onfocus="this.scrollIntoView({block:'start'})" oninput="searchMealFood('${m.key}')" placeholder="Scrivi mela, pollo, kefir…" class="meal-food-search w-full min-w-0 rounded-lg border border-stone-300 bg-white px-3 py-3 text-sm"><div id="meal-food-results-${m.key}" class="meal-food-results" aria-live="polite"></div><div class="grid grid-cols-[1fr_auto] gap-2"><label class="block text-[11px] font-bold text-stone-600"><span id="meal-qty-label-${m.key}">Quantità in ${QTY_UNIT_LABELS[mealQtyStateFor(m.key).unit]}</span><input id="meal-grams-${m.key}" type="number" min="0" step="any" inputmode="decimal" value="${mealQtyStateFor(m.key).amount}" oninput="previewMealFood('${m.key}')" class="mt-1 w-full rounded-lg border border-stone-300 px-3 py-3 text-base font-bold text-center"></label><button type="button" onclick="addSelectedFoodToMeal('${m.key}')" class="self-end min-h-12 rounded-lg bg-sage-600 px-4 py-3 text-sm font-bold text-white">Aggiungi</button></div><div id="meal-qty-units-${m.key}">${qtyUnitsHtml('setMealUnit', m.key, mealQtyStateFor(m.key).unit)}</div><p id="meal-preview-${m.key}" class="qty-conversion" aria-live="polite">Scrivi il nome del cibo: qui sotto compaiono gli alimenti da toccare</p><div class="flex justify-end"><button type="button" onclick="openMealFoodArchive('${m.key}', true)" class="min-h-9 text-[11px] font-bold text-stone-600 underline">Non è in elenco? Inseriscilo</button></div></div>
+                    <div class="rounded-xl border border-sage-200 bg-white p-2.5 space-y-2"><label class="block text-[11px] font-bold text-stone-600" for="meal-food-${m.key}">Cerca e scegli un alimento</label><input id="meal-food-${m.key}" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" onfocus="this.scrollIntoView({block:'start'})" oninput="searchMealFood('${m.key}')" placeholder="Scrivi pizza, sushi, spaghetti, fette biscottate…" class="meal-food-search w-full min-w-0 rounded-lg border border-stone-300 bg-white px-3 py-3 text-sm"><div id="meal-food-results-${m.key}" class="meal-food-results" aria-live="polite"></div><div class="grid grid-cols-[1fr_auto] gap-2"><label class="block text-[11px] font-bold text-stone-600"><span id="meal-qty-label-${m.key}">Quantità in ${QTY_UNIT_LABELS[mealQtyStateFor(m.key).unit]}</span><input id="meal-grams-${m.key}" type="number" min="0" step="any" inputmode="decimal" value="${mealQtyStateFor(m.key).amount}" oninput="previewMealFood('${m.key}')" class="mt-1 w-full rounded-lg border border-stone-300 px-3 py-3 text-base font-bold text-center"></label><button type="button" onclick="addSelectedFoodToMeal('${m.key}')" class="self-end min-h-12 rounded-lg bg-sage-600 px-4 py-3 text-sm font-bold text-white">Aggiungi</button></div><div id="meal-qty-units-${m.key}">${qtyUnitsHtml('setMealUnit', m.key, mealQtyStateFor(m.key).unit)}</div><p id="meal-preview-${m.key}" class="qty-conversion" aria-live="polite">Scrivi il nome del cibo: qui sotto compaiono gli alimenti da toccare</p><div class="flex justify-end"><button type="button" onclick="openMealFoodArchive('${m.key}', true)" class="min-h-9 text-[11px] font-bold text-stone-600 underline">Non è in elenco? Inseriscilo</button></div></div>
+                    <div id="meal-nuovo-${m.key}"></div>
                     <button type="button" onclick="openMealFoodArchive('${m.key}')" class="w-full rounded-xl bg-sage-600 px-2 py-2.5 text-[11px] font-bold text-white">Cerca nell’elenco completo</button>
+                    <div id="meal-elenco-${m.key}"></div>
                 </div>`;
             }).join('');
             renderTreats();
             applyMealSelectionVisibility();
+            if (typeof restoreMealPanels === 'function') restoreMealPanels();
 
             // Idratazione: solo acqua, in millilitri (bicchieri da 250 ml)
             const waterMl = waterMlOf(appState.today);
@@ -10067,16 +10088,16 @@ const USDA_SURVEY_DB = [
             if (unit === 'g') return qtyFmt(amount) + ' g';
             if (unit === 'pz') {
                 if (!profile.pieceGrams) return qtyFmt(amount) + ' ' + qtyUnitWord(amount, unit) + ' (indica tu quanto pesa circa un pezzo)';
-                return qtyFmt(amount) + ' ' + qtyUnitWord(amount, unit) + ' ≈ ' + qtyGramsFmt(grams) + ' g';
+                return qtyFmt(amount) + ' ' + qtyUnitWord(amount, unit) + ', circa ' + qtyGramsFmt(grams) + ' grammi';
             }
-            let text = qtyFmt(amount) + ' ml ≈ ' + qtyGramsFmt(grams) + ' g';
+            let text = qtyFmt(amount) + ' ml, circa ' + qtyGramsFmt(grams) + ' grammi';
             if (!profile.densityKnown) text += ' (stima: per i solidi meglio grammi o pezzi)';
             return text;
         }
         function qtyEntrySuffix(amount, unit, profile) {
             const grams = qtyToGrams(amount, unit, profile);
             if (unit === 'g') return '(' + qtyFmt(amount) + ' g)';
-            return '(' + qtyFmt(amount) + ' ' + qtyUnitWord(amount, unit) + ', circa ' + qtyGramsFmt(grams) + ' g)';
+            return '(' + qtyFmt(amount) + ' ' + qtyUnitWord(amount, unit) + ', circa ' + qtyGramsFmt(grams) + ' grammi)';
         }
         function qtyNutrition(per100, grams) {
             const f = (Number(grams) || 0) / 100;
@@ -10495,38 +10516,39 @@ function getDiaryDayByKey(key){return key===appState.today?.dateKey?appState.tod
                 previewMealFood(mealKey);
                 return;
             }
-            const phrase = mealFoodNormText(typed).replace(/\s+/g, ' ');
-            const stopwords = ['di', 'del', 'dello', 'della', 'dei', 'degli', 'delle', 'e', 'con', 'al', 'alla', 'il', 'lo', 'la', 'le', 'un', 'una'];
-            let tokens = phrase.split(' ').filter(t => t.length >= 2 && !stopwords.includes(t));
-            if (!tokens.length) tokens = phrase.split(' ').filter(Boolean);
-            const matches = [];
-            getAllFoods().forEach((food, index) => {
-                const searchable = mealFoodSearchable(food);
-                if (!tokens.every(t => searchable.includes(t))) return;
-                const name = mealFoodNormText(food.name);
-                let rank = 4;
-                if (name === phrase) rank = 0;
-                else if (name.startsWith(phrase)) rank = 1;
-                else if (name.includes(phrase)) rank = 2;
-                else if (tokens.every(t => name.includes(t))) rank = 3;
-                matches.push({ food: food, rank: rank, index: index });
-            });
-            matches.sort((a, b) => (a.rank - b.rank) || (a.index - b.index));
-            const results = matches.slice(0, 8).map(m => m.food);
+            if (mealSearchQueries[mealKey] !== typed) { mealSearchQueries[mealKey] = typed; delete mealSearchLimits[mealKey]; }
+            const ranked = mealFoodRankedMatches(typed);
+            const limit = mealSearchLimits[mealKey] || 20;
+            const results = ranked.slice(0, limit);
             if (box) {
                 box.innerHTML = results.length
-                    ? '<p class="meal-food-results-title">Tocca l’alimento giusto:</p>' + results.map(food =>
+                    ? '<p class="meal-food-results-title">Tocca l’alimento giusto: ' + ranked.length + (ranked.length === 1 ? ' alimento trovato' : ' alimenti trovati') + '</p>' + results.map(food =>
                         '<button type="button" class="meal-food-result" data-food-id="' + escapeHistoryText(food.id) + '" onclick="selectMealFood(\'' + mealKey + '\', this.dataset.foodId)">' +
                         '<span class="meal-food-result-name">' + escapeHistoryText(food.name) + '</span>' +
-                        '<span class="meal-food-result-kcal">' + (food.wholeKcal ? (food.wholeLabel || '1 pizza intera') + ' ≈ ' + escapeHistoryText(food.wholeKcal) + ' kcal · ' : '') + escapeHistoryText(food.kcal) + ' kcal per 100 g</span></button>'
+                        '<span class="meal-food-result-kcal">' + (food.wholeKcal ? (food.wholeLabel || '1 pizza intera') + ': circa ' + escapeHistoryText(food.wholeKcal) + ' kcal · ' : '') + escapeHistoryText(food.kcal) + ' kcal per 100 grammi' + (food.cat === 'Pizze classiche' ? ' · tocca per scegliere le aggiunte' : '') + '</span></button>'
                     ).join('')
-                    : '<p class="meal-food-no-results">Nessun alimento trovato per «' + escapeHistoryText(typed) + '». Controlla il nome oppure usa «Non è in elenco? Inseriscilo» qui sotto.</p>';
+                    + (ranked.length > results.length ? '<button type="button" class="meal-food-more" onclick="showAllMealFoodResults(\'' + mealKey + '\')">Mostra tutti i ' + ranked.length + ' alimenti</button>' : '')
+                    : '<p class="meal-food-no-results">Nessun alimento trovato per «' + escapeHistoryText(typed) + '». Controlla il nome, cerca nell’elenco completo qui sotto, oppure usa «Non è in elenco? Inseriscilo»: lo scrivi qui, senza uscire da questa schermata.</p>';
             }
             previewMealFood(mealKey);
         }
         function selectMealFood(mealKey, foodId) {
             const food = getAllFoods().find(f => f.id === foodId);
             if (!food) return;
+            if (typeof classicPizzaForFood === 'function' && classicPizzaForFood(food)) {
+                // Come in Cibi: toccando la pizza si scelgono subito le
+                // aggiunte, con il pasto (o lo sgarro) già impostato.
+                const pizzaState = mealQtyStateFor(mealKey);
+                pizzaState.foodId = food.id;
+                const pizzaInput = document.getElementById('meal-food-' + mealKey);
+                if (pizzaInput) pizzaInput.value = food.name;
+                const pizzaBox = document.getElementById('meal-food-results-' + mealKey);
+                if (pizzaBox) pizzaBox.innerHTML = '';
+                pendingMealKey = mealKey;
+                selectedMealKey = mealKey;
+                openFoodGramModal(food.id);
+                return;
+            }
             const state = mealQtyStateFor(mealKey);
             const input = document.getElementById('meal-food-' + mealKey);
             if (input) input.value = food.name;
@@ -10543,6 +10565,315 @@ function getDiaryDayByKey(key){return key===appState.today?.dateKey?appState.tod
             previewMealFood(mealKey);
             const qty = document.getElementById('meal-grams-' + mealKey);
             if (qty) { qty.focus({ preventScroll: true }); qty.select(); }
+        }
+        // Elenco completo dentro il pasto e gli Sgarri: la stessa lista di
+        // «Cibi e prodotti tuoi» (stessi cibi, stesse categorie, stesso
+        // pannello quantità con le aggiunte per le pizze classiche), ma si
+        // apre qui sotto, senza andare nella pagina dei Cibi. Se il cibo
+        // non è in elenco, si inserisce qui e resta tra i cibi tuoi.
+        const mealElencoState = { mealKey: null, query: '', cat: 'Tutti', limit: 80 };
+        const mealNuovoState = { mealKey: null, draft: null };
+        const mealSearchLimits = {};
+        const mealSearchQueries = {};
+        const MEAL_PANEL_KEYS = ['colazione', 'spuntino', 'pranzo', 'spuntino2', 'cena', 'sgarri'];
+        function mealFoodRankedMatches(typed) {
+            const phrase = mealFoodNormText(typed).replace(/\s+/g, ' ').trim();
+            if (!phrase) return getAllFoods();
+            const stopwords = ['di', 'del', 'dello', 'della', 'dei', 'degli', 'delle', 'e', 'con', 'al', 'alla', 'il', 'lo', 'la', 'le', 'un', 'una'];
+            let tokens = phrase.split(' ').filter(t => t.length >= 2 && !stopwords.includes(t));
+            if (!tokens.length) tokens = phrase.split(' ').filter(Boolean);
+            const matches = [];
+            getAllFoods().forEach((food, index) => {
+                const searchable = mealFoodSearchable(food);
+                if (!tokens.every(t => searchable.includes(t))) return;
+                const name = mealFoodNormText(food.name);
+                let rank = 4;
+                if (name === phrase) rank = 0;
+                else if (name.startsWith(phrase)) rank = 1;
+                else if (name.includes(phrase)) rank = 2;
+                else if (tokens.every(t => name.includes(t))) rank = 3;
+                matches.push({ food: food, rank: rank, index: index });
+            });
+            matches.sort((a, b) => (a.rank - b.rank) || (a.index - b.index));
+            return matches.map(m => m.food);
+        }
+        function showAllMealFoodResults(mealKey) {
+            mealSearchLimits[mealKey] = 100000;
+            searchMealFood(mealKey);
+        }
+        function mealElencoFoods() {
+            let foods = mealElencoState.query.trim().length >= 2
+                ? mealFoodRankedMatches(mealElencoState.query)
+                : getAllFoods();
+            if (mealElencoState.cat === 'Prodotto confezionato') foods = foods.filter(isPackagedFood);
+            else if (mealElencoState.cat !== 'Tutti') foods = foods.filter(f => f.cat === mealElencoState.cat);
+            return foods;
+        }
+        function openMealElenco(mealKey) {
+            if (mealElencoState.mealKey === mealKey) {
+                const openPanel = document.getElementById('meal-elenco-panel');
+                if (openPanel) { openPanel.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+            }
+            const typed = (document.getElementById('meal-food-' + mealKey)?.value || '').trim();
+            mealElencoState.mealKey = mealKey;
+            const typedIsExactFood = typed && getAllFoods().some(f => f.name.toLocaleLowerCase('it') === typed.toLocaleLowerCase('it'));
+            mealElencoState.query = typed.length >= 2 && !typedIsExactFood ? typed : '';
+            mealElencoState.cat = 'Tutti';
+            mealElencoState.limit = 80;
+            selectedMealKey = mealKey;
+            renderMealElencoPanel();
+            const panel = document.getElementById('meal-elenco-panel');
+            if (panel) panel.scrollIntoView({ block: 'start', behavior: 'smooth' });
+        }
+        function closeMealElenco() {
+            mealElencoState.mealKey = null;
+            MEAL_PANEL_KEYS.forEach(k => { const el = document.getElementById('meal-elenco-' + k); if (el) el.innerHTML = ''; });
+        }
+        function renderMealElencoPanel() {
+            const mealKey = mealElencoState.mealKey;
+            MEAL_PANEL_KEYS.forEach(k => {
+                if (k !== mealKey) { const el = document.getElementById('meal-elenco-' + k); if (el) el.innerHTML = ''; }
+            });
+            if (!mealKey) return;
+            const box = document.getElementById('meal-elenco-' + mealKey);
+            if (!box) return;
+            const foods = getAllFoods();
+            const cats = ['Tutti', 'Prodotto confezionato', ...new Set(foods.map(f => f.cat))];
+            const catIcons = { 'Tutti': '📋', 'I Miei Cibi': '⭐', 'Prodotto confezionato': '📦', 'Pizze classiche': '🍕', 'Prodotti Sheko': '🥞', 'Verdure & Ortaggi': '🥦', 'Cereali, Pasta & Legumi': '🍝', 'Carni & Affettati': '🍗', 'Pesce & Mare': '🐟', 'Formaggi, Latticini & Uova': '🧀', 'Frutta Fresca & Secca': '🍎', 'Condimenti & Dolci': '🫒', 'Spezie & Erbe': '🌿' };
+            const dest = mealKey === 'sgarri' ? 'come sgarro' : 'a ' + (MEAL_MENU_LABELS[mealKey] || mealKey);
+            box.innerHTML =
+                '<section id="meal-elenco-panel" class="meal-elenco" aria-label="Elenco completo dei cibi">' +
+                '<div class="meal-elenco-head"><div><h3 class="meal-elenco-title">🍎 Elenco completo dei cibi</h3>' +
+                '<p class="meal-elenco-sub">La stessa lista di «Cibi e prodotti tuoi», qui senza uscire da questa schermata. Tocca un cibo e lo aggiungi ' + escapeHistoryText(dest) + ': per le pizze classiche scegli anche le aggiunte.</p></div>' +
+                '<button type="button" class="meal-elenco-close" onclick="closeMealElenco()">Chiudi ✕</button></div>' +
+                '<input id="meal-elenco-search" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" class="meal-elenco-search" placeholder="Cerca un alimento (es. pizza, sushi, spaghetti, fette biscottate…)" value="' + escapeHistoryText(mealElencoState.query) + '" oninput="setMealElencoQuery(this.value)">' +
+                '<select id="meal-elenco-cat" class="meal-elenco-cat" aria-label="Categoria alimenti" onchange="setMealElencoCat(this.value)">' +
+                cats.map(c => '<option value="' + escapeHistoryText(c) + '"' + (c === mealElencoState.cat ? ' selected' : '') + '>' + (catIcons[c] || '🍽️') + ' ' + escapeHistoryText(c) + ' (' + (c === 'Tutti' ? foods.length : c === 'Prodotto confezionato' ? foods.filter(isPackagedFood).length : foods.filter(f => f.cat === c).length) + ')</option>').join('') +
+                '</select>' +
+                '<div id="meal-elenco-list" class="meal-elenco-list"></div>' +
+                '<button type="button" class="meal-elenco-nuovo" onclick="openMealNuovo(\'' + mealKey + '\')">➕ Non è in elenco? Inseriscilo qui</button>' +
+                '</section>';
+            updateMealElencoList();
+        }
+        function updateMealElencoList() {
+            const mealKey = mealElencoState.mealKey;
+            const list = document.getElementById('meal-elenco-list');
+            if (!mealKey || !list) return;
+            const foods = mealElencoFoods();
+            if (!foods.length) {
+                list.innerHTML = '<p class="meal-elenco-empty">Nessun alimento trovato' + (mealElencoState.query.trim() ? ' per «' + escapeHistoryText(mealElencoState.query.trim()) + '»' : '') + '. Controlla il nome, cambia categoria, oppure inseriscilo tu con il pulsante qui sotto: resta salvato tra i tuoi cibi.</p>';
+                return;
+            }
+            const visible = foods.slice(0, mealElencoState.limit);
+            list.innerHTML = visible.map(f => {
+                const isCustomFood = (appState.customFoods || []).some(custom => custom.id === f.id);
+                const meta = (f.wholeKcal ? '<strong>' + escapeHistoryText(f.wholeLabel || '1 pizza intera') + ': circa ' + escapeHistoryText(f.wholeKcal) + ' kcal</strong>' + (f.cat === 'Pizze classiche' ? ' (stima) • tocca per scegliere le aggiunte' : '') + ' • ' : '')
+                    + 'Per 100 g: <strong>' + escapeHistoryText(f.kcal) + ' kcal</strong> • P: ' + escapeHistoryText(f.p) + 'g • C: ' + escapeHistoryText(f.c) + 'g • G: ' + escapeHistoryText(f.f) + 'g'
+                    + (isPackagedFood(f) ? ' • 📦 Prodotto confezionato' : (isCustomFood ? ' • ⭐ Cibo tuo' : ''))
+                    + (f.barcode ? ' • Codice a barre: ' + escapeHistoryText(f.barcode) : '')
+                    + (f.source && !f.barcode ? ' • USDA' : '');
+                return '<button type="button" class="meal-elenco-row" data-food-id="' + escapeHistoryText(f.id) + '" onclick="chooseMealElencoFood(\'' + mealKey + '\', this.dataset.foodId)">' +
+                    '<span class="meal-elenco-row-main"><span class="meal-elenco-row-name">' + escapeHistoryText(f.name) + '</span>' +
+                    '<span class="meal-elenco-row-meta">' + meta + '</span></span>' +
+                    '<span class="meal-elenco-usa">+ Usa</span></button>';
+            }).join('')
+            + (foods.length > mealElencoState.limit
+                ? '<button type="button" class="meal-elenco-more" onclick="showMoreMealElenco()">Mostrane ' + mealElencoState.limit + ' di ' + foods.length + ': mostra altri 80</button>'
+                : '<p class="meal-elenco-count">' + foods.length + (foods.length === 1 ? ' alimento trovato' : ' alimenti trovati') + '</p>');
+        }
+        function setMealElencoQuery(value) {
+            mealElencoState.query = value;
+            mealElencoState.limit = 80;
+            updateMealElencoList();
+        }
+        function setMealElencoCat(value) {
+            mealElencoState.cat = value;
+            mealElencoState.limit = 80;
+            updateMealElencoList();
+        }
+        function showMoreMealElenco() {
+            mealElencoState.limit += 80;
+            updateMealElencoList();
+        }
+        function chooseMealElencoFood(mealKey, foodId) {
+            pendingMealKey = mealKey;
+            selectedMealKey = mealKey;
+            openFoodGramModal(foodId);
+        }
+        function openMealNuovo(mealKey) {
+            if (mealNuovoState.mealKey === mealKey) {
+                const openPanel = document.getElementById('meal-nuovo-panel');
+                if (openPanel) { openPanel.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+            }
+            const typed = (document.getElementById('meal-food-' + mealKey)?.value || '').trim();
+            mealNuovoState.mealKey = mealKey;
+            mealNuovoState.draft = { name: typed, kcal: '', p: '', c: '', f: '', amount: '100', unit: 'g', pieceGrams: '' };
+            selectedMealKey = mealKey;
+            renderMealNuovo();
+            const panel = document.getElementById('meal-nuovo-panel');
+            if (panel) panel.scrollIntoView({ block: 'start', behavior: 'smooth' });
+            setTimeout(function () {
+                const field = document.getElementById(typed ? 'meal-nuovo-kcal' : 'meal-nuovo-name');
+                if (field) field.focus({ preventScroll: true });
+            }, 350);
+        }
+        function closeMealNuovo() {
+            mealNuovoState.mealKey = null;
+            mealNuovoState.draft = null;
+            MEAL_PANEL_KEYS.forEach(k => { const el = document.getElementById('meal-nuovo-' + k); if (el) el.innerHTML = ''; });
+        }
+        function mealNuovoDraft(field, value) {
+            if (mealNuovoState.draft) mealNuovoState.draft[field] = value;
+        }
+        function setMealNuovoUnit(unit) {
+            if (!mealNuovoState.draft) return;
+            mealNuovoState.draft.unit = unit;
+            setQtyButtonsPressed(document.getElementById('meal-nuovo-units'), unit);
+            const label = document.getElementById('meal-nuovo-qty-label');
+            if (label) label.textContent = 'Quantità in ' + QTY_UNIT_LABELS[unit];
+            const pieceRow = document.getElementById('meal-nuovo-piece-row');
+            if (pieceRow) pieceRow.classList.toggle('hidden', unit !== 'pz');
+        }
+        function renderMealNuovo() {
+            const mealKey = mealNuovoState.mealKey;
+            const draft = mealNuovoState.draft;
+            MEAL_PANEL_KEYS.forEach(k => {
+                if (k !== mealKey) { const el = document.getElementById('meal-nuovo-' + k); if (el) el.innerHTML = ''; }
+            });
+            if (!mealKey || !draft) return;
+            const box = document.getElementById('meal-nuovo-' + mealKey);
+            if (!box) return;
+            const dest = mealKey === 'sgarri'
+                ? (selectedTreatMealKey ? 'come sgarro a ' + MEAL_MENU_LABELS[selectedTreatMealKey] : 'come sgarro (prima scegli a che pasto hai fatto lo sgarro, qui sopra)')
+                : 'a ' + (MEAL_MENU_LABELS[mealKey] || mealKey);
+            box.innerHTML =
+                '<section id="meal-nuovo-panel" class="meal-nuovo" aria-label="Inserisci un cibo nuovo">' +
+                '<h3 class="meal-nuovo-title">➕ Inserisci un cibo nuovo</h3>' +
+                '<p class="meal-nuovo-sub">Prima scrivi il nome del cibo: se è già in elenco, compare qui sotto con le calorie già pronte e basta toccarlo, senza scrivere le calorie tu. Se non c’è, scrivi le calorie per 100 grammi: le trovi sulla confezione, nella tabella dei valori nutrizionali. Proteine, carboidrati e grassi sono facoltativi. Lo aggiungiamo subito ' + escapeHistoryText(dest) + ' e resta salvato tra i tuoi cibi, così la prossima volta lo ritrovi in elenco.</p>' +
+                '<label>Nome del cibo<input id="meal-nuovo-name" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Es. panino, hamburger, fette biscottate della mia marca" value="' + escapeHistoryText(draft.name) + '" oninput="mealNuovoDraft(\'name\', this.value);searchMealNuovoFood()"></label>' +
+                '<div id="meal-nuovo-results" class="meal-food-results" aria-live="polite"></div>' +
+                '<div class="meal-nuovo-grid">' +
+                '<label>Calorie per 100 grammi<input id="meal-nuovo-kcal" type="number" min="0" step="any" inputmode="decimal" placeholder="Es. 410" value="' + escapeHistoryText(draft.kcal) + '" oninput="mealNuovoDraft(\'kcal\', this.value)"></label>' +
+                '<label><span id="meal-nuovo-qty-label">Quantità in ' + QTY_UNIT_LABELS[draft.unit] + '</span><input id="meal-nuovo-amount" type="number" min="0" step="any" inputmode="decimal" value="' + escapeHistoryText(draft.amount) + '" oninput="mealNuovoDraft(\'amount\', this.value)"></label>' +
+                '</div>' +
+                '<div class="qty-units" id="meal-nuovo-units" role="group" aria-label="Unità di misura">' +
+                '<button type="button" class="qty-unit-btn" data-qty-unit="pz" aria-label="Pezzi" aria-pressed="' + (draft.unit === 'pz') + '" onclick="setMealNuovoUnit(\'pz\')">Pezzi</button>' +
+                '<button type="button" class="qty-unit-btn" data-qty-unit="g" aria-label="Grammi" aria-pressed="' + (draft.unit === 'g') + '" onclick="setMealNuovoUnit(\'g\')">g.</button>' +
+                '<button type="button" class="qty-unit-btn" data-qty-unit="ml" aria-label="Millilitri" aria-pressed="' + (draft.unit === 'ml') + '" onclick="setMealNuovoUnit(\'ml\')">ml.</button>' +
+                '</div>' +
+                '<label id="meal-nuovo-piece-row" class="' + (draft.unit === 'pz' ? '' : 'hidden') + '">Quanto pesa circa un pezzo, in grammi<input id="meal-nuovo-piece-grams" type="number" min="0" step="any" inputmode="decimal" placeholder="Es. 10" value="' + escapeHistoryText(draft.pieceGrams) + '" oninput="mealNuovoDraft(\'pieceGrams\', this.value)"></label>' +
+                '<div class="meal-nuovo-grid">' +
+                '<label>Proteine per 100 grammi (facoltativo)<input type="number" min="0" step="any" inputmode="decimal" value="' + escapeHistoryText(draft.p) + '" oninput="mealNuovoDraft(\'p\', this.value)"></label>' +
+                '<label>Carboidrati per 100 grammi (facoltativo)<input type="number" min="0" step="any" inputmode="decimal" value="' + escapeHistoryText(draft.c) + '" oninput="mealNuovoDraft(\'c\', this.value)"></label>' +
+                '</div>' +
+                '<label>Grassi per 100 grammi (facoltativo)<input type="number" min="0" step="any" inputmode="decimal" value="' + escapeHistoryText(draft.f) + '" oninput="mealNuovoDraft(\'f\', this.value)"></label>' +
+                '<button type="button" class="meal-nuovo-save" onclick="saveMealNuovo(\'' + mealKey + '\')">Salva e aggiungi ' + escapeHistoryText(mealKey === 'sgarri' ? 'come sgarro' : 'a ' + (MEAL_MENU_LABELS[mealKey] || mealKey)) + '</button>' +
+                '<button type="button" class="meal-nuovo-cancel" onclick="closeMealNuovo()">Annulla</button>' +
+                '</section>';
+            searchMealNuovoFood();
+        }
+        // Anche scrivendo il nome a mano in «Inserisci un cibo nuovo»
+        // (in ogni pasto e negli Sgarri) compare la selezione tra tutti
+        // i cibi: se è già in elenco, le calorie sono già pronte.
+        function searchMealNuovoFood() {
+            const box = document.getElementById('meal-nuovo-results');
+            const input = document.getElementById('meal-nuovo-name');
+            if (!box || !input) return;
+            const typed = input.value.trim();
+            if (typed.length < 2) { box.innerHTML = ''; return; }
+            const ranked = mealFoodRankedMatches(typed);
+            if (!ranked.length) { box.innerHTML = ''; return; }
+            box.innerHTML = '<p class="meal-food-results-title">È già in elenco? Tocca l’alimento giusto: le calorie sono già pronte</p>' + ranked.slice(0, 12).map(food =>
+                '<button type="button" class="meal-food-result" data-food-id="' + escapeHistoryText(food.id) + '" onclick="chooseMealNuovoExistingFood(this.dataset.foodId)">' +
+                '<span class="meal-food-result-name">' + escapeHistoryText(food.name) + '</span>' +
+                '<span class="meal-food-result-kcal">' + (food.wholeKcal ? (food.wholeLabel || '1 pizza intera') + ': circa ' + escapeHistoryText(food.wholeKcal) + ' kcal · ' : '') + escapeHistoryText(food.kcal) + ' kcal per 100 grammi' + (food.cat === 'Pizze classiche' ? ' · tocca per scegliere le aggiunte' : '') + '</span></button>'
+            ).join('');
+        }
+        function chooseMealNuovoExistingFood(foodId) {
+            const mealKey = mealNuovoState.mealKey;
+            if (!mealKey) return;
+            const food = getAllFoods().find(f => f.id === foodId);
+            if (!food) return;
+            closeMealNuovo();
+            selectMealFood(mealKey, food.id);
+            if (!(typeof classicPizzaForFood === 'function' && classicPizzaForFood(food))) {
+                const searchInput = document.getElementById('meal-food-' + mealKey);
+                if (searchInput) searchInput.scrollIntoView({ block: 'start' });
+            }
+        }
+        function saveMealNuovo(mealKey) {
+            const draft = mealNuovoState.draft;
+            if (!draft || mealNuovoState.mealKey !== mealKey) return;
+            const name = String(draft.name || '').trim();
+            let kcal = parseFloat(String(draft.kcal || '').replace(',', '.'));
+            const p = parseFloat(String(draft.p || '').replace(',', '.')) || 0;
+            const c = parseFloat(String(draft.c || '').replace(',', '.')) || 0;
+            const f = parseFloat(String(draft.f || '').replace(',', '.')) || 0;
+            const amount = qtyParse(draft.amount);
+            if (!name || isNaN(kcal) || kcal < 0) {
+                showToast('Inserisci almeno il nome del cibo e le calorie per 100 grammi.', '⚠️');
+                return;
+            }
+            if (nutritionMacrosImpossible(p, c, f)) {
+                showToast('Controlla proteine, carboidrati e grassi: in 100 grammi non possono superare 100 grammi in tutto. Scrivi i valori «per 100 grammi» della confezione.', '⚠️');
+                return;
+            }
+            if (!(amount > 0)) {
+                showToast('Indica una quantità maggiore di zero.', '⚠️');
+                return;
+            }
+            if (mealKey === 'sgarri' && !selectedTreatMealKey) {
+                showToast('Prima scegli a che pasto hai fatto lo sgarro: Colazione, Spuntino 1, Pranzo, Spuntino 2 o Cena.', '⚠️');
+                const grid = document.getElementById('treat-meal-grid');
+                if (grid) { grid.classList.add('treat-meal-needs-choice'); grid.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+                return;
+            }
+            const kjConvertedFrom = kcalPer100FromMaybeKj(kcal) != null ? kcal : null;
+            if (kjConvertedFrom != null) kcal = kcalPer100FromMaybeKj(kcal);
+            const profile = foodQtyProfile({ name: name });
+            const typedPiece = qtyParse(draft.pieceGrams);
+            if (typedPiece > 0) profile.pieceGrams = typedPiece;
+            const grams = qtyToGrams(amount, draft.unit, profile);
+            if (!(grams > 0)) {
+                showToast('Per aggiungerlo a pezzi, indica quanto pesa circa un pezzo, oppure scegli grammi o millilitri.', '⚠️');
+                return;
+            }
+            const food = { id: 'cf_' + Date.now(), name: name, cat: 'I Miei Cibi', kcal: Math.round(kcal), p: p, c: c, f: f, tags: [], packaged: false, baseName: name };
+            if (profile.pieceGrams) food.pieceGrams = profile.pieceGrams;
+            if (profile.densityKnown) food.density = profile.density;
+            if (draft.unit !== 'g') food.preferredUnit = draft.unit;
+            appState.customFoods = appState.customFoods || [];
+            appState.customFoods.unshift(food);
+            const nutrition = qtyNutrition(food, grams);
+            if (mealKey === 'sgarri') {
+                appState.today.treats = appState.today.treats || [];
+                appState.today.treats.push({
+                    id: 't_' + Date.now(), mealKey: selectedTreatMealKey, isTreat: true,
+                    name: food.name + ' ' + qtyEntrySuffix(amount, draft.unit, profile),
+                    kcal: nutrition.kcal, p: nutrition.p, c: nutrition.c, f: nutrition.f,
+                    qtyMeta: makeQtyMeta(food, amount, draft.unit, profile),
+                    treatMeta: { kind: 'Altro', description: food.name, manualKcal: false }
+                });
+            } else {
+                if (!appState.today.meals[mealKey]) appState.today.meals[mealKey] = [];
+                appState.today.meals[mealKey].push({
+                    id: 'custom_' + Date.now(),
+                    name: food.name + ' ' + qtyEntrySuffix(amount, draft.unit, profile),
+                    kcal: nutrition.kcal, p: nutrition.p, c: nutrition.c, f: nutrition.f,
+                    qtyMeta: makeQtyMeta(food, amount, draft.unit, profile)
+                });
+            }
+            foodSearchTextCache = new WeakMap();
+            foodDatalistCount = -1;
+            const usedUnit = draft.unit;
+            closeMealNuovo();
+            saveAppState();
+            renderTodayTab();
+            showToast(food.name + ' aggiunto ' + (mealKey === 'sgarri' ? 'come sgarro a ' + MEAL_MENU_LABELS[selectedTreatMealKey] : 'a ' + (MEAL_MENU_LABELS[mealKey] || mealKey)) + ': ' + qtyConversionText(amount, usedUnit, profile) + ', ' + nutrition.kcal + ' kcal. Resta salvato tra i tuoi cibi.' + (kjConvertedFrom != null ? ' Ho convertito i chilojoule in calorie: circa ' + Math.round(kcal) + ' kcal per 100 grammi.' : ''), '🍎');
+        }
+        function restoreMealPanels() {
+            if (mealElencoState.mealKey) renderMealElencoPanel();
+            if (mealNuovoState.mealKey) renderMealNuovo();
         }
         function syncMealQtyUi(mealKey) {
             const state = mealQtyStateFor(mealKey);
@@ -10599,7 +10930,7 @@ function getDiaryDayByKey(key){return key===appState.today?.dateKey?appState.tod
             }
             state.amount = qtyParse(document.getElementById('meal-grams-' + mealKey)?.value);
             const grams = qtyToGrams(state.amount, state.unit, profile);
-            if (preview) preview.textContent = food.name + ' · per 100 g: ' + food.kcal + ' kcal · ' + qtyConversionText(state.amount, state.unit, profile) + ' · circa ' + qtyNutrition(food, grams).kcal + ' kcal';
+            if (preview) preview.textContent = food.name + ' · per 100 grammi: ' + food.kcal + ' kcal · ' + qtyConversionText(state.amount, state.unit, profile) + ' · circa ' + qtyNutrition(food, grams).kcal + ' kcal';
         }
 
         function addSelectedFoodToMeal(mealKey) {
@@ -10611,20 +10942,21 @@ function getDiaryDayByKey(key){return key===appState.today?.dateKey?appState.tod
             const profile = foodQtyProfile(food);
             const grams = qtyToGrams(amount, state.unit, profile);
             if (!(grams > 0)) { showToast('Per i pezzi serve il peso di un pezzo: usa grammi o millilitri.', '⚠️'); return; }
+            if (typeof classicPizzaForFood === 'function' && classicPizzaForFood(food)) {
+                // Pizza classica dalla ricerca, in ogni pasto e negli
+                // Sgarri: stesso pannello con le aggiunte che c'è in Cibi,
+                // già impostato sul pasto scelto (o come sgarro).
+                pendingMealKey = mealKey;
+                selectedMealKey = mealKey;
+                openFoodGramModal(food.id);
+                modalQtyState.unit = state.unit;
+                const modalInput = document.getElementById('modal-grams-input');
+                if (modalInput) modalInput.value = amount;
+                renderModalQuickPortions();
+                updateModalGramsPreview();
+                return;
+            }
             if (mealKey === 'sgarri') {
-                // Pizza classica dalla ricerca sgarri: stesso pannello con le
-                // aggiunte, già impostato come sgarro al posto del pasto scelto.
-                if (typeof classicPizzaForFood === 'function' && classicPizzaForFood(food)) {
-                    pendingMealKey = 'sgarri';
-                    selectedMealKey = 'sgarri';
-                    openFoodGramModal(food.id);
-                    modalQtyState.unit = state.unit;
-                    const modalInput = document.getElementById('modal-grams-input');
-                    if (modalInput) modalInput.value = amount;
-                    renderModalQuickPortions();
-                    updateModalGramsPreview();
-                    return;
-                }
                 if (!selectedTreatMealKey) {
                     showToast('Prima scegli a che pasto hai fatto lo sgarro: Colazione, Spuntino 1, Pranzo, Spuntino 2 o Cena.','⚠️');
                     const grid = document.getElementById('treat-meal-grid');
@@ -10725,10 +11057,89 @@ function getDiaryDayByKey(key){return key===appState.today?.dateKey?appState.tod
             if (label && label.firstChild) label.firstChild.textContent = 'Quantità in ' + QTY_UNIT_LABELS[treatQtyState.unit];
             setQtyButtonsPressed(document.getElementById('treat-qty-units'), treatQtyState.unit);
         }
+        // «Altro» negli Sgarri: scrivendo il nome (panino, hamburger...)
+        // compare la selezione tra tutti i cibi dell'elenco, con le
+        // calorie già pronte, come nella ricerca dei pasti. Toccando
+        // l'alimento giusto le calorie si calcolano da sole.
+        let treatAltroFoodId = null;
+        let treatAltroShowAll = false;
+        function treatAltroSelectedFood() {
+            if (!treatAltroFoodId) return null;
+            const food = getAllFoods().find(f => f.id === treatAltroFoodId);
+            const typed = (document.getElementById('treat-name')?.value || '').trim().toLocaleLowerCase('it');
+            return (food && typed === food.name.toLocaleLowerCase('it')) ? food : null;
+        }
+        function searchTreatAltroFood() {
+            const kindEl = document.getElementById('treat-kind');
+            const input = document.getElementById('treat-name');
+            const box = document.getElementById('treat-altro-results');
+            if (!kindEl || !input || !box) return;
+            const typed = input.value.trim();
+            const selected = treatAltroSelectedFood();
+            if (selected) { box.innerHTML = ''; updateTreatPreview(); return; }
+            treatAltroFoodId = null;
+            if (typed.length < 2) { box.innerHTML = ''; treatAltroShowAll = false; updateTreatPreview(); return; }
+            const ranked = mealFoodRankedMatches(typed);
+            if (!ranked.length) {
+                box.innerHTML = kindEl.value === 'Altro'
+                    ? '<p class="meal-food-no-results">Nessun alimento trovato per «' + escapeHistoryText(typed) + '». Controlla il nome, oppure usa «Non è in elenco? Inseriscilo» qui sopra: lo scrivi senza uscire dagli Sgarri. Se sai le calorie totali, puoi anche scriverle tu qui sotto.</p>'
+                    : '';
+                updateTreatPreview();
+                return;
+            }
+            const results = treatAltroShowAll ? ranked : ranked.slice(0, 20);
+            box.innerHTML = '<p class="meal-food-results-title">Tocca l’alimento giusto: le calorie sono già pronte (' + ranked.length + (ranked.length === 1 ? ' alimento trovato' : ' alimenti trovati') + ')</p>' + results.map(food =>
+                '<button type="button" class="meal-food-result" data-food-id="' + escapeHistoryText(food.id) + '" onclick="selectTreatAltroFood(this.dataset.foodId)">' +
+                '<span class="meal-food-result-name">' + escapeHistoryText(food.name) + '</span>' +
+                '<span class="meal-food-result-kcal">' + (food.wholeKcal ? (food.wholeLabel || '1 pizza intera') + ': circa ' + escapeHistoryText(food.wholeKcal) + ' kcal · ' : '') + escapeHistoryText(food.kcal) + ' kcal per 100 grammi' + (food.cat === 'Pizze classiche' ? ' · tocca per scegliere le aggiunte' : '') + '</span></button>'
+            ).join('')
+            + (ranked.length > results.length ? '<button type="button" class="meal-food-more" onclick="treatAltroShowAll = true; searchTreatAltroFood()">Mostra tutti i ' + ranked.length + ' alimenti</button>' : '');
+            updateTreatPreview();
+        }
+        function selectTreatAltroFood(foodId) {
+            const food = getAllFoods().find(f => f.id === foodId);
+            if (!food) return;
+            if (typeof classicPizzaForFood === 'function' && classicPizzaForFood(food)) {
+                // Pizza classica: stesso pannello con le aggiunte e le
+                // calorie della pizza intera, come nella ricerca sopra.
+                treatAltroFoodId = null;
+                const nameInput = document.getElementById('treat-name');
+                if (nameInput) nameInput.value = '';
+                const box = document.getElementById('treat-altro-results');
+                if (box) box.innerHTML = '';
+                const searchInput = document.getElementById('meal-food-sgarri');
+                if (searchInput) searchInput.value = food.name;
+                selectMealFood('sgarri', food.id);
+                return;
+            }
+            const kindEl = document.getElementById('treat-kind');
+            if (kindEl) kindEl.value = 'Altro';
+            treatAltroFoodId = food.id;
+            treatAltroShowAll = false;
+            const nameInput = document.getElementById('treat-name');
+            if (nameInput) nameInput.value = food.name;
+            const box = document.getElementById('treat-altro-results');
+            if (box) box.innerHTML = '';
+            const profile = foodQtyProfile(food);
+            treatQtyState.kind = 'Altro';
+            treatQtyState.manualUnit = false;
+            treatQtyState.unit = profile.naturalUnit;
+            treatQtyState.amount = profile.defaults[profile.naturalUnit];
+            syncTreatQtyUi();
+            updateTreatPreview();
+            const qty = document.getElementById('treat-quantity');
+            if (qty) { qty.focus({ preventScroll: true }); qty.select(); }
+        }
         function setTreatUnit(unit) {
             if (unit === treatQtyState.unit) return;
             const kind = document.getElementById('treat-kind').value;
-            const profile = treatProfile(kind);
+            const chosenFood = treatAltroSelectedFood();
+            const profile = chosenFood ? foodQtyProfile(chosenFood) : treatProfile(kind);
+            if (chosenFood && unit === 'pz' && !profile.pieceGrams) {
+                const box = document.getElementById('treat-conversion');
+                if (box) box.textContent = 'Per ' + chosenFood.name + ' non conosciamo il peso di un pezzo: usa grammi o millilitri.';
+                return;
+            }
             const amount = qtyParse(document.getElementById('treat-quantity').value);
             const grams = qtyToGrams(amount, treatQtyState.unit, profile);
             if (grams > 0) treatQtyState.amount = qtyFromGrams(grams, unit, profile);
@@ -10751,11 +11162,25 @@ function getDiaryDayByKey(key){return key===appState.today?.dateKey?appState.tod
                 syncTreatQtyUi();
             }
             treatQtyState.amount = qtyParse(document.getElementById('treat-quantity').value);
-            const grams = qtyToGrams(treatQtyState.amount, treatQtyState.unit, profile);
             const manualKcal = qtyParse(document.getElementById('treat-kcal').value);
-            const estimatedKcal = qtyNutrition(treatPer100(kind), grams).kcal;
-            box.textContent = qtyConversionText(treatQtyState.amount, treatQtyState.unit, profile) +
-                (manualKcal > 0 ? ' · ' + Math.round(manualKcal) + ' kcal inserite da te (valgono per tutta la quantità)' : ' · circa ' + estimatedKcal + ' kcal (stima)');
+            const chosenFood = treatAltroSelectedFood();
+            if (chosenFood) {
+                const foodProfile = foodQtyProfile(chosenFood);
+                const foodGrams = qtyToGrams(treatQtyState.amount, treatQtyState.unit, foodProfile);
+                box.textContent = chosenFood.name + ' · per 100 grammi: ' + chosenFood.kcal + ' kcal · ' +
+                    qtyConversionText(treatQtyState.amount, treatQtyState.unit, foodProfile) +
+                    (manualKcal > 0 ? ' · ' + Math.round(manualKcal) + ' kcal inserite da te (valgono per tutta la quantità)' : ' · circa ' + qtyNutrition(chosenFood, foodGrams).kcal + ' kcal, calcolate dal diario');
+            } else if (kind === 'Altro' && !(manualKcal > 0)) {
+                const typedName = (document.getElementById('treat-name')?.value || '').trim();
+                box.textContent = typedName.length >= 2
+                    ? 'Tocca l’alimento giusto tra quelli qui sopra: le calorie compaiono da sole, senza scriverle tu. Se non c’è, usa «Non è in elenco? Inseriscilo» qui sopra, oppure scrivi tu le calorie totali qui sotto.'
+                    : 'Scrivi il nome del cibo qui sopra, per esempio panino o hamburger: compaiono gli alimenti di tutto l’elenco con le calorie già pronte.';
+            } else {
+                const grams = qtyToGrams(treatQtyState.amount, treatQtyState.unit, profile);
+                const estimatedKcal = qtyNutrition(treatPer100(kind), grams).kcal;
+                box.textContent = qtyConversionText(treatQtyState.amount, treatQtyState.unit, profile) +
+                    (manualKcal > 0 ? ' · ' + Math.round(manualKcal) + ' kcal inserite da te (valgono per tutta la quantità)' : ' · circa ' + estimatedKcal + ' kcal (stima)');
+            }
             const label = document.getElementById('treat-quantity-label');
             if (label && label.firstChild) label.firstChild.textContent = 'Quantità in ' + QTY_UNIT_LABELS[treatQtyState.unit];
             setQtyButtonsPressed(document.getElementById('treat-qty-units'), treatQtyState.unit);
@@ -10804,6 +11229,45 @@ function getDiaryDayByKey(key){return key===appState.today?.dateKey?appState.tod
             const entered=qtyParse(document.getElementById('treat-kcal').value);
             const amount=qtyParse(document.getElementById('treat-quantity').value);
             if(!(amount>0)){showToast('Indica una quantità maggiore di zero.','⚠️');return;}
+            const chosenFood=treatAltroSelectedFood();
+            if(chosenFood){
+                const foodProfile=foodQtyProfile(chosenFood);
+                const foodGrams=qtyToGrams(amount,treatQtyState.unit,foodProfile);
+                if(!(foodGrams>0)){showToast('Per i pezzi serve il peso di un pezzo: usa grammi o millilitri.','⚠️');return;}
+                const foodNutrition=qtyNutrition(chosenFood,foodGrams);
+                const foodManualKcal=entered>0;
+                const foodKcal=foodManualKcal?Math.round(entered):foodNutrition.kcal;
+                appState.today.treats=appState.today.treats||[];
+                appState.today.treats.push({
+                    id:'t_'+Date.now(),
+                    mealKey:selectedTreatMealKey, isTreat:true,
+                    name:chosenFood.name+' '+qtyEntrySuffix(amount,treatQtyState.unit,foodProfile),
+                    kcal:foodKcal, p:foodNutrition.p, c:foodNutrition.c, f:foodNutrition.f, estimated:!foodManualKcal,
+                    qtyMeta:makeQtyMeta(chosenFood,amount,treatQtyState.unit,foodProfile),
+                    treatMeta:{kind:'Altro',description:chosenFood.name,manualKcal:foodManualKcal}
+                });
+                const usedTreatUnit=treatQtyState.unit;
+                treatAltroFoodId=null;
+                treatQtyState.kind=null;
+                document.getElementById('treat-name').value='';document.getElementById('treat-kcal').value='';
+                const altroBox=document.getElementById('treat-altro-results');if(altroBox)altroBox.innerHTML='';
+                saveAppState();renderTodayTab();showToast(chosenFood.name+' aggiunto come sgarro a '+MEAL_MENU_LABELS[selectedTreatMealKey]+': '+qtyConversionText(amount,usedTreatUnit,foodProfile)+', circa '+foodKcal+' kcal contate dentro '+MEAL_MENU_LABELS[selectedTreatMealKey],'🍕');
+                return;
+            }
+            if(kind==='Altro'&&!(entered>0)){
+                if(description.length>=2&&mealFoodRankedMatches(description).length){
+                    showToast('Tocca prima l’alimento giusto tra quelli sotto il nome: le calorie si calcolano da sole.','⚠️');
+                    const altroBox=document.getElementById('treat-altro-results');
+                    if(altroBox)altroBox.scrollIntoView({block:'center',behavior:'smooth'});
+                }else if(description){
+                    showToast('Questo cibo non è in elenco: usa «Non è in elenco? Inseriscilo» qui sopra, oppure scrivi tu le calorie totali.','⚠️');
+                }else{
+                    showToast('Scrivi il nome del cibo, per esempio panino o hamburger, e tocca l’alimento giusto: le calorie compaiono da sole.','⚠️');
+                    const nameInput=document.getElementById('treat-name');
+                    if(nameInput){nameInput.scrollIntoView({block:'center',behavior:'smooth'});nameInput.focus({preventScroll:true});}
+                }
+                return;
+            }
             const profile=treatProfile(kind);
             const grams=qtyToGrams(amount,treatQtyState.unit,profile);
             const manualKcal=entered>0;
@@ -11297,7 +11761,7 @@ function renderFoodDatalist() {
             if (genericDestination) genericDestination.classList.toggle('hidden', Boolean(current));
             if (!current) return;
             const base = document.getElementById('modal-pizza-base');
-            if (base) base.innerHTML = 'Pizza <strong>' + current.label + '</strong> intera (circa ' + food.pieceGrams + ' g): <strong>≈ ' + food.wholeKcal + ' kcal</strong> di partenza. Scegli le aggiunte qui sotto: il totale si aggiorna subito.';
+            if (base) base.innerHTML = 'Pizza <strong>' + current.label + '</strong> intera, circa ' + food.pieceGrams + ' grammi: <strong>circa ' + food.wholeKcal + ' kcal</strong> di partenza. Scegli le aggiunte qui sotto: il totale si aggiorna subito.';
             const extrasBox = document.getElementById('modal-pizza-extras');
             if (extrasBox) {
                 extrasBox.innerHTML = PIZZA_EXTRAS.map(extra => {
@@ -11341,7 +11805,7 @@ function renderFoodDatalist() {
             if (Math.abs(factor - 1) < 0.001) {
                 box.textContent = `Pizza ${totals.current.label}${extrasTxt}: circa ${totals.kcal} kcal per la pizza intera (stima indicativa).`;
             } else {
-                box.textContent = `Pizza ${totals.current.label}${extrasTxt}: circa ${kcal} kcal per la quantità scelta (pizza intera con aggiunte ≈ ${totals.kcal} kcal, stima indicativa).`;
+                box.textContent = `Pizza ${totals.current.label}${extrasTxt}: circa ${kcal} kcal per la quantità scelta (pizza intera con aggiunte: circa ${totals.kcal} kcal, stima indicativa).`;
             }
         }
         function togglePizzaTreatMeal() {
@@ -11376,7 +11840,7 @@ function renderFoodDatalist() {
             const extrasTxt = totals.extras.length ? ' + ' + totals.extras.map(e => e.label).join(', ') : '';
             const wholeName = `Pizza ${totals.current.label} (1 pizza intera)${extrasTxt}`;
             const name = (modalQtyState.unit === 'pz' && Math.abs(amount - 1) < 0.001)
-                ? wholeName + ' (1 pezzo ≈ ' + totals.grams + ' g)'
+                ? wholeName + ' (1 pezzo, circa ' + totals.grams + ' grammi)'
                 : `Pizza ${totals.current.label}${extrasTxt} ` + qtyEntrySuffix(amount, modalQtyState.unit, profile);
             const synthetic = { id: totals.food.id, name: wholeName, kcal: totals.kcal / totals.grams * 100, p: totals.p / totals.grams * 100, c: totals.c / totals.grams * 100, f: totals.f / totals.grams * 100 };
             const item = { id: 'pizza_' + Date.now(), name, kcal, p, c, f, estimated: true, qtyMeta: makeQtyMeta(synthetic, amount, modalQtyState.unit, profile) };
@@ -11460,7 +11924,7 @@ function renderFoodDatalist() {
                             <h3 class="text-sm font-bold text-stone-800 whitespace-normal break-words leading-snug">${escapeHistoryText(f.name)}</h3>
                         </div>
                         <p class="text-[11px] text-stone-500 mt-0.5">
-                            ${f.wholeKcal ? `<strong>${escapeHistoryText(f.wholeLabel || '1 pizza intera')} ≈ ${escapeHistoryText(f.wholeKcal)} kcal</strong>${f.cat === 'Pizze classiche' ? ' (stima) • tocca per scegliere le aggiunte' : ''} • ` : ''}Per 100 g: <strong>${escapeHistoryText(f.kcal)} kcal</strong> • P: ${escapeHistoryText(f.p)}g • C: ${escapeHistoryText(f.c)}g • G: ${escapeHistoryText(f.f)}g${isPackagedFood(f) ? ' • 📦 Prodotto confezionato' : (isCustomFood ? ' • Alimento generico' : '')}${f.barcode ? ' • Codice a barre: '+escapeHistoryText(f.barcode) : ''}${f.source && !f.barcode ? ` • <span title="${escapeHistoryText(f.source)}">USDA</span>` : ''}
+                            ${f.wholeKcal ? `<strong>${escapeHistoryText(f.wholeLabel || '1 pizza intera')}: circa ${escapeHistoryText(f.wholeKcal)} kcal</strong>${f.cat === 'Pizze classiche' ? ' (stima) • tocca per scegliere le aggiunte' : ''} • ` : ''}Per 100 g: <strong>${escapeHistoryText(f.kcal)} kcal</strong> • P: ${escapeHistoryText(f.p)}g • C: ${escapeHistoryText(f.c)}g • G: ${escapeHistoryText(f.f)}g${isPackagedFood(f) ? ' • 📦 Prodotto confezionato' : (isCustomFood ? ' • Alimento generico' : '')}${f.barcode ? ' • Codice a barre: '+escapeHistoryText(f.barcode) : ''}${f.source && !f.barcode ? ` • <span title="${escapeHistoryText(f.source)}">USDA</span>` : ''}
                         </p>
                     </div>
                                         <div class="shrink-0 flex flex-col items-stretch gap-1">
@@ -11743,24 +12207,9 @@ function renderFoodDatalist() {
         }
 
         function openMealFoodArchive(mealKey, addNew=false) {
-            pendingMealKey = mealKey;
-            const typedName = document.getElementById(`meal-food-${mealKey}`)?.value?.trim() || '';
-            switchTab('cibi');
-            document.getElementById('food-search-input').value = '';
-            activeFoodCategory = 'Tutti';
-            renderFoodList();
-            if (addNew) {
-                const form = document.getElementById('custom-food-form');
-                form.classList.remove('hidden');
-                document.getElementById('cibi-new-food-btn')?.setAttribute('aria-expanded', 'true');
-                document.getElementById('cf-barcode').value = '';
-                document.getElementById('cf-barcode-note').classList.add('hidden');
-                if (typedName) document.getElementById('cf-name').value = typedName;
-                const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-                form.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'});
-                setTimeout(() => document.getElementById('cf-name')?.focus({preventScroll: true}), reduceMotion ? 0 : 350);
-            }
-            else showToast(`Cerca un alimento e scegli la quantità per ${MEAL_MENU_LABELS[mealKey] || mealKey}`, '🔎');
+            selectedMealKey = mealKey;
+            if (addNew) openMealNuovo(mealKey);
+            else openMealElenco(mealKey);
         }
 
         // Modale quantità: pezzi, grammi o millilitri
@@ -11791,7 +12240,7 @@ function renderFoodDatalist() {
             const light = evaluateFoodHealthLight(food);
             document.getElementById('modal-food-cat').textContent = food.cat + (isPackagedFood(food) ? ' · Prodotto confezionato' : '');
             document.getElementById('modal-food-name').textContent = food.name;
-            document.getElementById('modal-food-100g').textContent = (food.wholeKcal ? `${food.wholeLabel || '1 pizza intera'} ≈ ${food.wholeKcal} kcal${classicPizzaForFood(food) ? ' (stima indicativa)' : ''}. ` : '') + `Per 100 g: ${food.kcal} kcal (Prot ${food.p} g, Carb ${food.c} g, Gras ${food.f} g)`;
+            document.getElementById('modal-food-100g').textContent = (food.wholeKcal ? `${food.wholeLabel || '1 pizza intera'}: circa ${food.wholeKcal} kcal${classicPizzaForFood(food) ? ' (stima indicativa)' : ''}. ` : '') + `Per 100 g: ${food.kcal} kcal (Prot ${food.p} g, Carb ${food.c} g, Gras ${food.f} g)`;
             document.getElementById('modal-food-health-note').innerHTML = `<span class="inline-block w-2.5 h-2.5 rounded-full ${light.color} mr-1.5"></span><strong>${light.label}:</strong> ${light.note}`;
             document.getElementById('modal-grams-input').value = modalQtyState.amount;
             document.getElementById('modal-piece-grams').value = profile.pieceGrams || '';
@@ -11895,7 +12344,7 @@ function renderFoodDatalist() {
             document.getElementById('modal-piece-row').classList.toggle('hidden', !(modalQtyState.unit === 'pz' && !foodQtyProfile(selectedModalFood).pieceGrams));
             document.getElementById('modal-qty-conversion').textContent =
                 (pizzaTotals && modalQtyState.unit === 'pz' && amount > 0
-                    ? qtyFmt(amount) + (amount === 1 ? ' pizza intera con aggiunte' : ' pizze intere con aggiunte') + ' ≈ ' + qtyGramsFmt(grams) + ' g'
+                    ? qtyFmt(amount) + (amount === 1 ? ' pizza intera con aggiunte' : ' pizze intere con aggiunte') + ', circa ' + qtyGramsFmt(grams) + ' grammi'
                     : qtyConversionText(amount, modalQtyState.unit, profile)) + (grams > 0 ? ' · circa ' + nutrition.kcal + ' kcal' : '');
             document.getElementById('modal-calc-kcal').textContent = nutrition.kcal;
             document.getElementById('modal-calc-macros').textContent = `Prot: ${qtyFmt(nutrition.p)} g • Carb: ${qtyFmt(nutrition.c)} g • Gras: ${qtyFmt(nutrition.f)} g`;
@@ -12845,14 +13294,14 @@ function renderFoodDatalist() {
                 : (isLactoseFree ? 'Bevanda senza lattosio o vegetale + pane/cereali e un frutto, secondo le tue preferenze' : 'Latte, yogurt o bevanda vegetale + pane/cereali e frutta, secondo le tue preferenze');
 
             const spuntinoMenu = isDiabetic
-                ? '1 mela piccola con buccia oppure 10 mandorle (≈ 85 kcal)'
-                : '1 frutto fresco di stagione (150g) oppure 1 yogurt magro/skyr (≈ 90 kcal)';
+                ? '1 mela piccola con buccia oppure 10 mandorle (circa 85 kcal)'
+                : '1 frutto fresco di stagione (150g) oppure 1 yogurt magro/skyr (circa 90 kcal)';
 
             const primoCarb = isGlutenFree
                 ? '70g Riso Basmati o Quinoa'
                 : (isDiabetic ? '65g Pasta integrale o Farro' : '75g Pasta integrale o Riso');
 
-            const pranzoMenu = `${primoCarb} con zucchine e pomodorini + ${isChol ? '120g filetti di merluzzo o tonno al naturale' : '110g petto di pollo alla piastra'} + 1 cucchiaino olio EVO (≈ 460 kcal)`;
+            const pranzoMenu = `${primoCarb} con zucchine e pomodorini + ${isChol ? '120g filetti di merluzzo o tonno al naturale' : '110g petto di pollo alla piastra'} + 1 cucchiaino olio EVO (circa 460 kcal)`;
 
             const cenaMenu = `${isChol ? 'Pesce al forno o legumi' : 'Uova, pollo, tacchino o legumi'} + verdure a scelta + ${isGlutenFree ? 'pane o cereali senza glutine' : 'pane o cereali a scelta'}; quantità da adattare al tuo piano e alla tua fame.`;
 
@@ -12876,7 +13325,7 @@ function renderFoodDatalist() {
         function renderShoppingList() {
             const box=document.getElementById('shopping-list-container'); if(!box)return;
             appState.shoppingList=appState.shoppingList||[];
-            box.innerHTML=appState.shoppingList.map((x,i)=>`<div class="flex items-center justify-between rounded-xl border border-stone-200 bg-stone-50 px-3 py-2"><span>${x}</span><button type="button" onclick="removeShoppingItem(${i})" class="font-bold text-stone-400">×</button></div>`).join('')||'<p class="text-stone-400 italic">La tua lista è vuota.</p>';
+            box.innerHTML=appState.shoppingList.map((x,i)=>`<div class="flex items-center justify-between rounded-xl border border-stone-200 bg-stone-50 px-3 py-2"><span>${escapeHistoryText(x)}</span><button type="button" onclick="removeShoppingItem(${i})" class="font-bold text-stone-400">×</button></div>`).join('')||'<p class="text-stone-400 italic">La tua lista è vuota.</p>';
         }
         function addShoppingItem() {
             const input=document.getElementById('shopping-item-input'), item=input.value.trim(); if(!item)return;
