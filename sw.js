@@ -1,17 +1,30 @@
 // Diario Alimentare & Benessere — copia salvata nel telefono (service worker)
-// Correzione proposta il 22 dicembre 2026 per la pagina 404 dall'iconcina:
-// 1) una risposta di errore (per esempio 404) non viene più salvata in memoria;
-// 2) se la rete risponde con un errore aprendo il diario, viene mostrata
-//    l'ultima copia buona del diario invece della pagina 404;
-// 3) il nome della memoria cambia (v2), così la vecchia copia, anche se
-//    contenesse la pagina 404, viene cancellata all'attivazione.
-const CACHE = 'diario-alimentare-benessere-v2';
+// Aggiornamento per la nuova intestazione e la nuova icona termoshaker:
+// 1) il nome della memoria cambia (v3), così la vecchia copia viene
+//    cancellata all'attivazione e il diario si aggiorna davvero;
+// 2) una risposta di errore (per esempio 404) non viene salvata in memoria;
+// 3) se la rete risponde con un errore aprendo il diario, viene mostrata
+//    l'ultima copia buona del diario invece della pagina 404.
+const CACHE = 'diario-alimentare-benessere-v3';
+const FILE_DA_SALVARE = [
+  './',
+  './index.html',
+  './intestazione-diario.jpg',
+  './manifest.webmanifest',
+  './favicon.ico',
+  './shaker-32.png',
+  './shaker-180.png',
+  './shaker-192.png',
+  './shaker-512.png'
+];
 
 self.addEventListener('install', function (event) {
   self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE).then(function (cache) {
-      return cache.addAll(['./', './index.html']);
+      return Promise.all(FILE_DA_SALVARE.map(function (file) {
+        return cache.add(file).catch(function () {});
+      }));
     }).catch(function () {})
   );
 });
